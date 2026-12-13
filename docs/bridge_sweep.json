@@ -1,0 +1,121 @@
+{
+  "scope": "LOD0 moving assemblies, convex XY hull per joint. 25 equally spaced positions, linear interpolation of joint angles and extensions with wheel height corrected, independently paired adjacent bridges. Rectangular VDGS head plus pedestal footprint. No third-party aircraft or runtime IK timing.",
+  "stands": 83,
+  "doorCases": 124,
+  "sampledPoses": 3100,
+  "reoriented": {
+    "108R": 26.0,
+    "121": 21.0,
+    "140": 29.0,
+    "203": 25.0
+  },
+  "minDisplayClearanceM": 2.274,
+  "minAdjacentBridgeGapM": 0.705,
+  "displayContacts": [],
+  "bridgeContacts": [],
+  "nearestDisplays": [
+    [
+      2.274,
+      "137R",
+      "137L",
+      "narrow",
+      2
+    ],
+    [
+      2.699,
+      "140",
+      "139",
+      "narrow",
+      0
+    ],
+    [
+      4.315,
+      "203",
+      "204",
+      "narrow",
+      0
+    ],
+    [
+      5.08,
+      "121",
+      "120",
+      "narrow",
+      0
+    ],
+    [
+      5.392,
+      "137L",
+      "137L",
+      "narrow",
+      24
+    ],
+    [
+      5.677,
+      "108R",
+      "108L",
+      "narrow",
+      0
+    ],
+    [
+      6.877,
+      "108L",
+      "108L",
+      "narrow",
+      24
+    ],
+    [
+      7.319,
+      "139",
+      "139",
+      "narrow",
+      24
+    ]
+  ],
+  "nearestBridgePairs": [
+    [
+      0.705,
+      "204",
+      "203",
+      "narrow",
+      24,
+      "narrow",
+      0
+    ],
+    [
+      0.716,
+      "108R",
+      "108L",
+      "narrow",
+      0,
+      "narrow",
+      24
+    ],
+    [
+      0.805,
+      "140",
+      "139",
+      "narrow",
+      0,
+      "narrow",
+      24
+    ],
+    [
+      0.944,
+      "137R",
+      "137L",
+      "narrow",
+      14,
+      "narrow",
+      24
+    ],
+    [
+      1.163,
+      "121",
+      "120",
+      "narrow",
+      0,
+      "narrow",
+      24
+    ]
+  ]
+}

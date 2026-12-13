@@ -1,0 +1,34 @@
+# Local captures, intermediate geometry and private reference material
+/research/
+/work/
+/output/
+/.playwright-cli/
+/.codex/
+/.agents/
+/previews/progress/
+/previews/views/[0-9][0-9].png
+/previews/views/[0-9][0-9][0-9].png
+
+# The editable Blender files and the compiled scenery are GitHub release assets.
+*.blend
+*.blend[0-9]*
+*.zip
+*.zip.sha256
+!ZUTF_MSFS2024_0.10.4.zip.sha256
+/MSFS2024/*
+!/MSFS2024/ZUTF.xml
+!/MSFS2024/PackageDefinitions/
+!/MSFS2024/PackageSources/
+*.user
+*.suo
+.vs/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+.venv/
+.env
+.env.*
+Thumbs.db
+.DS_Store

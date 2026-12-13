@@ -1,0 +1,347 @@
+{
+  "airport": "ZUTF",
+  "source": "MSFS XML and authored glTF reconstructed in Blender, not a live session",
+  "viewpoints": 457,
+  "stands": 208,
+  "interactiveGates": 83,
+  "packedImages": 36,
+  "matchedDayNightViews": 457,
+  "sharedSDKObjects": 627,
+  "nightFixtureObjects": 1105,
+  "depthPass": true,
+  "selected": [
+    {
+      "frame": 108,
+      "phase": "day",
+      "camera": "108L   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1081,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 1
+      }
+    },
+    {
+      "frame": 233,
+      "phase": "day",
+      "camera": "233   |   进位",
+      "display": {
+        "TFU_DGS_ID": 2330,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 4233,
+      "phase": "day",
+      "camera": "233   |   停止",
+      "display": {
+        "TFU_DGS_ID": 2330,
+        "TFU_DGS_STATE": 3,
+        "TFU_DGS_M": 0,
+        "TFU_DGS_T": 0,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 2233,
+      "phase": "day",
+      "camera": "233   |   横向修正",
+      "display": {
+        "TFU_DGS_ID": 2330,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 9,
+        "TFU_DGS_T": 4,
+        "TFU_DGS_STEER": -1,
+        "TFU_DGS_BARS": 3,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 6233,
+      "phase": "day",
+      "camera": "233   |   越位",
+      "display": {
+        "TFU_DGS_ID": 2330,
+        "TFU_DGS_STATE": 4,
+        "TFU_DGS_M": 0,
+        "TFU_DGS_T": 0,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 204,
+      "phase": "day",
+      "camera": "204   |   进位",
+      "display": {
+        "TFU_DGS_ID": 2040,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 1
+      }
+    },
+    {
+      "frame": 120,
+      "phase": "day",
+      "camera": "120   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1200,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 1
+      }
+    },
+    {
+      "frame": 139,
+      "phase": "day",
+      "camera": "139   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1390,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 262,
+      "phase": "day",
+      "camera": "262   |   机坪",
+      "display": null
+    },
+    {
+      "frame": 1108,
+      "phase": "day",
+      "camera": "108R   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1082,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 137,
+      "phase": "day",
+      "camera": "137L   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1371,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 1
+      }
+    },
+    {
+      "frame": 1137,
+      "phase": "day",
+      "camera": "137R   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1372,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 108,
+      "phase": "night",
+      "camera": "108L   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1081,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 1
+      }
+    },
+    {
+      "frame": 233,
+      "phase": "night",
+      "camera": "233   |   进位",
+      "display": {
+        "TFU_DGS_ID": 2330,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 4233,
+      "phase": "night",
+      "camera": "233   |   停止",
+      "display": {
+        "TFU_DGS_ID": 2330,
+        "TFU_DGS_STATE": 3,
+        "TFU_DGS_M": 0,
+        "TFU_DGS_T": 0,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 2233,
+      "phase": "night",
+      "camera": "233   |   横向修正",
+      "display": {
+        "TFU_DGS_ID": 2330,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 9,
+        "TFU_DGS_T": 4,
+        "TFU_DGS_STEER": -1,
+        "TFU_DGS_BARS": 3,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 6233,
+      "phase": "night",
+      "camera": "233   |   越位",
+      "display": {
+        "TFU_DGS_ID": 2330,
+        "TFU_DGS_STATE": 4,
+        "TFU_DGS_M": 0,
+        "TFU_DGS_T": 0,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 204,
+      "phase": "night",
+      "camera": "204   |   进位",
+      "display": {
+        "TFU_DGS_ID": 2040,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 1
+      }
+    },
+    {
+      "frame": 120,
+      "phase": "night",
+      "camera": "120   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1200,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 1
+      }
+    },
+    {
+      "frame": 139,
+      "phase": "night",
+      "camera": "139   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1390,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 262,
+      "phase": "night",
+      "camera": "262   |   机坪",
+      "display": null
+    },
+    {
+      "frame": 1108,
+      "phase": "night",
+      "camera": "108R   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1082,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    },
+    {
+      "frame": 137,
+      "phase": "night",
+      "camera": "137L   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1371,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 1
+      }
+    },
+    {
+      "frame": 1137,
+      "phase": "night",
+      "camera": "137R   |   进位",
+      "display": {
+        "TFU_DGS_ID": 1372,
+        "TFU_DGS_STATE": 2,
+        "TFU_DGS_M": 17,
+        "TFU_DGS_T": 7,
+        "TFU_DGS_STEER": 0,
+        "TFU_DGS_BARS": 0,
+        "TFU_DGS_LAMP": 0
+      }
+    }
+  ],
+  "continuousScene": "dgs_replay.json",
+  "pairsRendered": [
+    108,
+    233,
+    4233,
+    2233,
+    6233,
+    204,
+    120,
+    139,
+    262
+  ],
+  "lateralConvention": "Positive module offset is aircraft right. The seat is independently positioned 0.544 m left of the axis."
+}

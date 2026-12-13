@@ -1,0 +1,6449 @@
+{
+  "note": "Illustrative paths in the Blender master. Four rays per segment, floor samples at <=1.35 m. APM ride and vertical lift motion excluded from pedestrian tests.",
+  "routes": [
+    {
+      "route": "101 F101S0",
+      "walk_m": 51.09,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "101 F101S1",
+      "walk_m": 51.09,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "101 F101S2",
+      "walk_m": 49.18,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "101 F101S3",
+      "walk_m": 49.18,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "102 F102S0",
+      "walk_m": 48.7,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "102 F102S1",
+      "walk_m": 48.7,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "102 F102S2",
+      "walk_m": 46.79,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "102 F102S3",
+      "walk_m": 46.79,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "103 F103S0",
+      "walk_m": 48.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "103 F103S1",
+      "walk_m": 48.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "103 F103S2",
+      "walk_m": 46.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "103 F103S3",
+      "walk_m": 46.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "104 F104S0",
+      "walk_m": 52.88,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "104 F104S1",
+      "walk_m": 52.88,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "104 F104S2",
+      "walk_m": 50.96,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "104 F104S3",
+      "walk_m": 50.96,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "105 F105S0",
+      "walk_m": 59.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "105 F105S1",
+      "walk_m": 59.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "105 F105S2",
+      "walk_m": 57.57,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "105 F105S3",
+      "walk_m": 57.57,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "106 F106S0",
+      "walk_m": 79.15,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 63,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "106 F106S1",
+      "walk_m": 79.15,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 63,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "106 F106S2",
+      "walk_m": 77.24,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 61,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "106 F106S3",
+      "walk_m": 77.24,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 61,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "108L F108LS0",
+      "walk_m": 65.01,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 53,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "108L F108LS1",
+      "walk_m": 65.01,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 53,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "108L F108LS2",
+      "walk_m": 63.1,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 51,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "108L F108LS3",
+      "walk_m": 63.1,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 51,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "108R F108RS0",
+      "walk_m": 62.62,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 51,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "108R F108RS1",
+      "walk_m": 62.62,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 51,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "108R F108RS2",
+      "walk_m": 60.7,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "108R F108RS3",
+      "walk_m": 60.7,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "110 F110S0",
+      "walk_m": 55.92,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "110 F110S1",
+      "walk_m": 55.92,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "110 F110S2",
+      "walk_m": 54.01,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "110 F110S3",
+      "walk_m": 54.01,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "111 F111S0",
+      "walk_m": 53.1,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "111 F111S1",
+      "walk_m": 53.1,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "111 F111S2",
+      "walk_m": 51.19,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "111 F111S3",
+      "walk_m": 51.19,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "113 F113S0",
+      "walk_m": 56.68,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "113 F113S1",
+      "walk_m": 56.68,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "113 F113S2",
+      "walk_m": 54.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "113 F113S3",
+      "walk_m": 54.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "114 F114S0",
+      "walk_m": 52.56,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "114 F114S1",
+      "walk_m": 52.56,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "114 F114S2",
+      "walk_m": 50.64,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "114 F114S3",
+      "walk_m": 50.64,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "115 F115S0",
+      "walk_m": 56.05,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "115 F115S1",
+      "walk_m": 56.05,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "115 F115S2",
+      "walk_m": 54.13,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "115 F115S3",
+      "walk_m": 54.13,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "116 F116S0",
+      "walk_m": 58.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "116 F116S1",
+      "walk_m": 58.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "116 F116S2",
+      "walk_m": 56.63,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "116 F116S3",
+      "walk_m": 56.63,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "117 F117S0",
+      "walk_m": 54.8,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "117 F117S1",
+      "walk_m": 54.8,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "117 F117S2",
+      "walk_m": 52.89,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "117 F117S3",
+      "walk_m": 52.89,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "118 F118S0",
+      "walk_m": 59.77,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "118 F118S1",
+      "walk_m": 59.77,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "118 F118S2",
+      "walk_m": 57.85,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "118 F118S3",
+      "walk_m": 57.85,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "119 F119S0",
+      "walk_m": 53.68,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "119 F119S1",
+      "walk_m": 53.68,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "119 F119S2",
+      "walk_m": 51.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "119 F119S3",
+      "walk_m": 51.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "120 F120S0",
+      "walk_m": 54.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "120 F120S1",
+      "walk_m": 54.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "120 F120S2",
+      "walk_m": 52.66,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "120 F120S3",
+      "walk_m": 52.66,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "121 F121S0",
+      "walk_m": 52.18,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "121 F121S1",
+      "walk_m": 52.18,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "121 F121S2",
+      "walk_m": 50.27,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "121 F121S3",
+      "walk_m": 50.27,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "122 F122S0",
+      "walk_m": 52.24,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "122 F122S1",
+      "walk_m": 52.24,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "122 F122S2",
+      "walk_m": 50.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "122 F122S3",
+      "walk_m": 50.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "123 F123S0",
+      "walk_m": 58.23,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "123 F123S1",
+      "walk_m": 58.23,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "123 F123S2",
+      "walk_m": 56.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "123 F123S3",
+      "walk_m": 56.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "124 F124S0",
+      "walk_m": 60.91,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "124 F124S1",
+      "walk_m": 60.91,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "124 F124S2",
+      "walk_m": 59.0,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "124 F124S3",
+      "walk_m": 59.0,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "125 F125S0",
+      "walk_m": 53.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "125 F125S1",
+      "walk_m": 53.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "125 F125S2",
+      "walk_m": 51.84,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "125 F125S3",
+      "walk_m": 51.84,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "126 F126S0",
+      "walk_m": 60.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "126 F126S1",
+      "walk_m": 60.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "126 F126S2",
+      "walk_m": 58.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "126 F126S3",
+      "walk_m": 58.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "127 F127S0",
+      "walk_m": 62.93,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 51,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "127 F127S1",
+      "walk_m": 62.93,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 51,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "127 F127S2",
+      "walk_m": 61.01,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "127 F127S3",
+      "walk_m": 61.01,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "128 F128S0",
+      "walk_m": 63.66,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 52,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "128 F128S1",
+      "walk_m": 63.66,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 52,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "128 F128S2",
+      "walk_m": 61.74,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "128 F128S3",
+      "walk_m": 61.74,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "129 F129S0",
+      "walk_m": 60.05,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "129 F129S1",
+      "walk_m": 60.05,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "129 F129S2",
+      "walk_m": 58.13,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "129 F129S3",
+      "walk_m": 58.13,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "130 F130S0",
+      "walk_m": 57.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "130 F130S1",
+      "walk_m": 57.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "130 F130S2",
+      "walk_m": 55.67,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "130 F130S3",
+      "walk_m": 55.67,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "131 F131S0",
+      "walk_m": 60.12,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "131 F131S1",
+      "walk_m": 60.12,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "131 F131S2",
+      "walk_m": 58.2,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "131 F131S3",
+      "walk_m": 58.2,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "132 F132S0",
+      "walk_m": 59.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "132 F132S1",
+      "walk_m": 59.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "132 F132S2",
+      "walk_m": 57.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "132 F132S3",
+      "walk_m": 57.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "134 F134S0",
+      "walk_m": 56.27,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "134 F134S1",
+      "walk_m": 56.27,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "134 F134S2",
+      "walk_m": 54.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "134 F134S3",
+      "walk_m": 54.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "135 F135S0",
+      "walk_m": 60.08,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "135 F135S1",
+      "walk_m": 59.77,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "135 F135S2",
+      "walk_m": 58.16,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "135 F135S3",
+      "walk_m": 58.16,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "137L F137LS0",
+      "walk_m": 69.78,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 56,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "137L F137LS1",
+      "walk_m": 69.78,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 56,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "137L F137LS2",
+      "walk_m": 67.86,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 54,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "137L F137LS3",
+      "walk_m": 67.86,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 54,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "137R F137RS0",
+      "walk_m": 67.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 54,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "137R F137RS1",
+      "walk_m": 67.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 54,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "137R F137RS2",
+      "walk_m": 65.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 52,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "137R F137RS3",
+      "walk_m": 65.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 52,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "139 F139S0",
+      "walk_m": 55.73,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "139 F139S1",
+      "walk_m": 55.73,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "139 F139S2",
+      "walk_m": 53.82,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "139 F139S3",
+      "walk_m": 53.82,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "140 F140S0",
+      "walk_m": 53.08,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "140 F140S1",
+      "walk_m": 53.08,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "140 F140S2",
+      "walk_m": 51.16,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "140 F140S3",
+      "walk_m": 51.16,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "141 F141S0",
+      "walk_m": 58.61,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "141 F141S1",
+      "walk_m": 58.61,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "141 F141S2",
+      "walk_m": 56.7,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "141 F141S3",
+      "walk_m": 56.7,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "142 F142S0",
+      "walk_m": 59.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "142 F142S1",
+      "walk_m": 59.37,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "142 F142S2",
+      "walk_m": 57.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "142 F142S3",
+      "walk_m": 57.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "143 F143S0",
+      "walk_m": 62.27,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 51,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "143 F143S1",
+      "walk_m": 62.27,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 51,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "143 F143S2",
+      "walk_m": 60.35,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "143 F143S3",
+      "walk_m": 60.35,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "144 F144S0",
+      "walk_m": 63.68,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 52,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "144 F144S1",
+      "walk_m": 63.68,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 52,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "144 F144S2",
+      "walk_m": 61.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "144 F144S3",
+      "walk_m": 61.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "145 F145S0",
+      "walk_m": 62.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 51,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "145 F145S1",
+      "walk_m": 62.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 51,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "145 F145S2",
+      "walk_m": 60.67,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "145 F145S3",
+      "walk_m": 60.67,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "201 F201S0",
+      "walk_m": 51.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "201 F201S1",
+      "walk_m": 51.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "201 F201S2",
+      "walk_m": 49.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "201 F201S3",
+      "walk_m": 49.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "202 F202S0",
+      "walk_m": 53.92,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "202 F202S1",
+      "walk_m": 53.92,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "202 F202S2",
+      "walk_m": 52.0,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "202 F202S3",
+      "walk_m": 52.0,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "203 F203S0",
+      "walk_m": 52.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "203 F203S1",
+      "walk_m": 52.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "203 F203S2",
+      "walk_m": 50.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "203 F203S3",
+      "walk_m": 50.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "204 F204S0",
+      "walk_m": 50.12,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "204 F204S1",
+      "walk_m": 50.12,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "204 F204S2",
+      "walk_m": 48.2,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "204 F204S3",
+      "walk_m": 48.2,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "205 F205S0",
+      "walk_m": 53.89,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "205 F205S1",
+      "walk_m": 53.89,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "205 F205S2",
+      "walk_m": 51.98,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "205 F205S3",
+      "walk_m": 51.98,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "206 F206S0",
+      "walk_m": 56.15,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "206 F206S1",
+      "walk_m": 56.15,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "206 F206S2",
+      "walk_m": 54.23,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "206 F206S3",
+      "walk_m": 54.23,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "208 F208S0",
+      "walk_m": 55.71,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "208 F208S1",
+      "walk_m": 55.71,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "208 F208S2",
+      "walk_m": 53.8,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "208 F208S3",
+      "walk_m": 53.8,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "209 F209S0",
+      "walk_m": 62.13,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "209 F209S1",
+      "walk_m": 62.13,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "209 F209S2",
+      "walk_m": 60.21,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "209 F209S3",
+      "walk_m": 60.21,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "210 F210S0",
+      "walk_m": 58.01,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "210 F210S1",
+      "walk_m": 58.01,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "210 F210S2",
+      "walk_m": 56.09,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "210 F210S3",
+      "walk_m": 56.09,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "211 F211S0",
+      "walk_m": 58.18,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "211 F211S1",
+      "walk_m": 58.18,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "211 F211S2",
+      "walk_m": 56.26,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "211 F211S3",
+      "walk_m": 56.26,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "212 F212S0",
+      "walk_m": 55.24,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "212 F212S1",
+      "walk_m": 55.24,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "212 F212S2",
+      "walk_m": 53.32,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "212 F212S3",
+      "walk_m": 53.32,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "214 F214S0",
+      "walk_m": 52.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "214 F214S1",
+      "walk_m": 52.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "214 F214S2",
+      "walk_m": 50.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "214 F214S3",
+      "walk_m": 50.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "215 F215S0",
+      "walk_m": 53.71,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "215 F215S1",
+      "walk_m": 53.71,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "215 F215S2",
+      "walk_m": 51.79,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "215 F215S3",
+      "walk_m": 51.79,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "216 F216S0",
+      "walk_m": 51.02,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "216 F216S1",
+      "walk_m": 51.02,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "216 F216S2",
+      "walk_m": 49.11,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "216 F216S3",
+      "walk_m": 49.11,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "217 F217S0",
+      "walk_m": 47.77,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "217 F217S1",
+      "walk_m": 47.77,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "217 F217S2",
+      "walk_m": 45.85,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "217 F217S3",
+      "walk_m": 45.85,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "218 F218S0",
+      "walk_m": 43.65,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 37,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "218 F218S1",
+      "walk_m": 43.65,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 37,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "218 F218S2",
+      "walk_m": 41.74,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 35,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "218 F218S3",
+      "walk_m": 41.74,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 35,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "219 F219S0",
+      "walk_m": 51.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "219 F219S1",
+      "walk_m": 51.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "219 F219S2",
+      "walk_m": 49.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "219 F219S3",
+      "walk_m": 49.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "221 F221S0",
+      "walk_m": 58.05,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "221 F221S1",
+      "walk_m": 58.05,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "221 F221S2",
+      "walk_m": 56.14,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "221 F221S3",
+      "walk_m": 56.14,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "222 F222S0",
+      "walk_m": 55.88,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "222 F222S1",
+      "walk_m": 55.88,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "222 F222S2",
+      "walk_m": 53.96,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "222 F222S3",
+      "walk_m": 53.96,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "223 F223S0",
+      "walk_m": 60.9,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "223 F223S1",
+      "walk_m": 60.9,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "223 F223S2",
+      "walk_m": 58.98,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "223 F223S3",
+      "walk_m": 58.98,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "224 F224S0",
+      "walk_m": 58.78,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "224 F224S1",
+      "walk_m": 58.78,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "224 F224S2",
+      "walk_m": 56.8,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "224 F224S3",
+      "walk_m": 56.87,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "226 F226S0",
+      "walk_m": 59.03,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "226 F226S1",
+      "walk_m": 59.03,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "226 F226S2",
+      "walk_m": 57.12,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "226 F226S3",
+      "walk_m": 57.12,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "227 F227S0",
+      "walk_m": 59.63,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "227 F227S1",
+      "walk_m": 59.63,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 49,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "227 F227S2",
+      "walk_m": 57.71,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "227 F227S3",
+      "walk_m": 57.71,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 47,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "228 F228S0",
+      "walk_m": 61.78,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "228 F228S1",
+      "walk_m": 61.78,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "228 F228S2",
+      "walk_m": 59.86,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "228 F228S3",
+      "walk_m": 59.86,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "229 F229S0",
+      "walk_m": 56.66,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "229 F229S1",
+      "walk_m": 56.66,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "229 F229S2",
+      "walk_m": 54.75,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "229 F229S3",
+      "walk_m": 54.75,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "230 F230S0",
+      "walk_m": 59.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "230 F230S1",
+      "walk_m": 59.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "230 F230S2",
+      "walk_m": 57.6,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "230 F230S3",
+      "walk_m": 57.6,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "232 F232S0",
+      "walk_m": 55.81,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "232 F232S1",
+      "walk_m": 55.81,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "232 F232S2",
+      "walk_m": 53.89,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "232 F232S3",
+      "walk_m": 53.89,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "233 F233S0",
+      "walk_m": 56.57,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "233 F233S1",
+      "walk_m": 56.57,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 46,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "233 F233S2",
+      "walk_m": 54.65,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "233 F233S3",
+      "walk_m": 54.65,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "235 F235S0",
+      "walk_m": 49.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "235 F235S1",
+      "walk_m": 49.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "235 F235S2",
+      "walk_m": 47.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 39,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "235 F235S3",
+      "walk_m": 47.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 39,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "236 F236S0",
+      "walk_m": 47.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "236 F236S1",
+      "walk_m": 47.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "236 F236S2",
+      "walk_m": 45.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "236 F236S3",
+      "walk_m": 45.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "237 F237S0",
+      "walk_m": 52.21,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "237 F237S1",
+      "walk_m": 52.21,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "237 F237S2",
+      "walk_m": 50.29,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "237 F237S3",
+      "walk_m": 50.29,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "239 F239S0",
+      "walk_m": 54.05,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "239 F239S1",
+      "walk_m": 54.05,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 44,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "239 F239S2",
+      "walk_m": 52.13,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "239 F239S3",
+      "walk_m": 52.13,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 42,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "241 F241S0",
+      "walk_m": 73.68,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 59,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "241 F241S1",
+      "walk_m": 73.68,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 59,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "241 F241S2",
+      "walk_m": 71.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 57,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "241 F241S3",
+      "walk_m": 71.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 57,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "243 F243S0",
+      "walk_m": 61.63,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "243 F243S1",
+      "walk_m": 61.63,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 50,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "243 F243S2",
+      "walk_m": 59.72,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "243 F243S3",
+      "walk_m": 59.72,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 48,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "245 F245S0",
+      "walk_m": 55.29,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "245 F245S1",
+      "walk_m": 55.29,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 45,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "245 F245S2",
+      "walk_m": 53.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "245 F245S3",
+      "walk_m": 53.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 43,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "246 F246S0",
+      "walk_m": 48.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "246 F246S1",
+      "walk_m": 48.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "246 F246S2",
+      "walk_m": 46.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "246 F246S3",
+      "walk_m": 46.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "247 F247S0",
+      "walk_m": 49.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "247 F247S1",
+      "walk_m": 49.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "247 F247S2",
+      "walk_m": 47.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 39,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "247 F247S3",
+      "walk_m": 47.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 39,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "248 F248S0",
+      "walk_m": 48.13,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "248 F248S1",
+      "walk_m": 48.13,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "248 F248S2",
+      "walk_m": 46.22,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "248 F248S3",
+      "walk_m": 46.22,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "249 F249S0",
+      "walk_m": 49.29,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "249 F249S1",
+      "walk_m": 49.29,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 41,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "249 F249S2",
+      "walk_m": 47.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 39,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "249 F249S3",
+      "walk_m": 47.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 39,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "250 F250S0",
+      "walk_m": 47.72,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "250 F250S1",
+      "walk_m": 47.72,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 40,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "250 F250S2",
+      "walk_m": 45.8,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "250 F250S3",
+      "walk_m": 45.8,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 38,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "251 F251S0",
+      "walk_m": 41.99,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 36,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "251 F251S1",
+      "walk_m": 41.99,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 36,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "251 F251S2",
+      "walk_m": 40.07,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 34,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "251 F251S3",
+      "walk_m": 40.07,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 34,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "252 F252S0",
+      "walk_m": 41.08,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 35,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "252 F252S1",
+      "walk_m": 41.08,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 35,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "252 F252S2",
+      "walk_m": 39.16,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 33,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "252 F252S3",
+      "walk_m": 39.16,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 33,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "161 Q27S0",
+      "walk_m": 16.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "161 Q27S1",
+      "walk_m": 16.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "161 Q27S2",
+      "walk_m": 19.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "161 Q27S3",
+      "walk_m": 19.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "162 Q27S0",
+      "walk_m": 16.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "162 Q27S1",
+      "walk_m": 16.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "162 Q27S2",
+      "walk_m": 19.49,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "162 Q27S3",
+      "walk_m": 19.49,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "163 Q27S0",
+      "walk_m": 16.56,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "163 Q27S1",
+      "walk_m": 16.56,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "163 Q27S2",
+      "walk_m": 19.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "163 Q27S3",
+      "walk_m": 19.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "164 Q27S0",
+      "walk_m": 16.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "164 Q27S1",
+      "walk_m": 16.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "164 Q27S2",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "164 Q27S3",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "165 Q27S0",
+      "walk_m": 16.53,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "165 Q27S1",
+      "walk_m": 16.53,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "165 Q27S2",
+      "walk_m": 19.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "165 Q27S3",
+      "walk_m": 19.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "166 Q27S0",
+      "walk_m": 16.52,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "166 Q27S1",
+      "walk_m": 16.52,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "166 Q27S2",
+      "walk_m": 19.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "166 Q27S3",
+      "walk_m": 19.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "168 Q27S0",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "168 Q27S1",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "168 Q27S2",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "168 Q27S3",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "169 Q27S0",
+      "walk_m": 16.49,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "169 Q27S1",
+      "walk_m": 16.49,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "169 Q27S2",
+      "walk_m": 19.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "169 Q27S3",
+      "walk_m": 19.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "170 Q27S0",
+      "walk_m": 16.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "170 Q27S1",
+      "walk_m": 16.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "170 Q27S2",
+      "walk_m": 19.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "170 Q27S3",
+      "walk_m": 19.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "171 Q27S0",
+      "walk_m": 16.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "171 Q27S1",
+      "walk_m": 16.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "171 Q27S2",
+      "walk_m": 19.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "171 Q27S3",
+      "walk_m": 19.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "172 Q27S0",
+      "walk_m": 16.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "172 Q27S1",
+      "walk_m": 16.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "172 Q27S2",
+      "walk_m": 19.37,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "172 Q27S3",
+      "walk_m": 19.37,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "173 Q27S0",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "173 Q27S1",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "173 Q27S2",
+      "walk_m": 19.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "173 Q27S3",
+      "walk_m": 19.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "174 Q27S0",
+      "walk_m": 16.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "174 Q27S1",
+      "walk_m": 16.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "174 Q27S2",
+      "walk_m": 19.35,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "174 Q27S3",
+      "walk_m": 19.35,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "175 Q27S0",
+      "walk_m": 16.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "175 Q27S1",
+      "walk_m": 16.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "175 Q27S2",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "175 Q27S3",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "176 Q27S0",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "176 Q27S1",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "176 Q27S2",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "176 Q27S3",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "177 Q27S0",
+      "walk_m": 16.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "177 Q27S1",
+      "walk_m": 16.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "177 Q27S2",
+      "walk_m": 19.32,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "177 Q27S3",
+      "walk_m": 19.32,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "178 Q27S0",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "178 Q27S1",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "178 Q27S2",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "178 Q27S3",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "179 Q27S0",
+      "walk_m": 16.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "179 Q27S1",
+      "walk_m": 16.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "179 Q27S2",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "179 Q27S3",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "180 Q22S0",
+      "walk_m": 16.53,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "180 Q22S1",
+      "walk_m": 16.53,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "180 Q22S2",
+      "walk_m": 19.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "180 Q22S3",
+      "walk_m": 19.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "181 Q22S0",
+      "walk_m": 16.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "181 Q22S1",
+      "walk_m": 16.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "181 Q22S2",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "181 Q22S3",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "182 Q25S0",
+      "walk_m": 16.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "182 Q25S1",
+      "walk_m": 16.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "182 Q25S2",
+      "walk_m": 19.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "182 Q25S3",
+      "walk_m": 19.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "183 Q25S0",
+      "walk_m": 16.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "183 Q25S1",
+      "walk_m": 16.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "183 Q25S2",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "183 Q25S3",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "184 Q25S0",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "184 Q25S1",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "184 Q25S2",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "184 Q25S3",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "185 Q25S0",
+      "walk_m": 16.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "185 Q25S1",
+      "walk_m": 16.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "185 Q25S2",
+      "walk_m": 19.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "185 Q25S3",
+      "walk_m": 19.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "186 Q25S0",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "186 Q25S1",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "186 Q25S2",
+      "walk_m": 19.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "186 Q25S3",
+      "walk_m": 19.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "187 Q25S0",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "187 Q25S1",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "187 Q25S2",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "187 Q25S3",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "188 Q25S0",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "188 Q25S1",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "188 Q25S2",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "188 Q25S3",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "281 Q48S0",
+      "walk_m": 16.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "281 Q48S1",
+      "walk_m": 16.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "281 Q48S2",
+      "walk_m": 19.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "281 Q48S3",
+      "walk_m": 19.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "282 Q48S0",
+      "walk_m": 16.57,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "282 Q48S1",
+      "walk_m": 16.57,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "282 Q48S2",
+      "walk_m": 19.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "282 Q48S3",
+      "walk_m": 19.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "283 Q48S0",
+      "walk_m": 16.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "283 Q48S1",
+      "walk_m": 16.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "283 Q48S2",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "283 Q48S3",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "284 Q48S0",
+      "walk_m": 16.52,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "284 Q48S1",
+      "walk_m": 16.52,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "284 Q48S2",
+      "walk_m": 19.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "284 Q48S3",
+      "walk_m": 19.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "285 Q48S0",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "285 Q48S1",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "285 Q48S2",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "285 Q48S3",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "286 Q48S0",
+      "walk_m": 16.49,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "286 Q48S1",
+      "walk_m": 16.49,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "286 Q48S2",
+      "walk_m": 19.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "286 Q48S3",
+      "walk_m": 19.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "287 Q48S0",
+      "walk_m": 16.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "287 Q48S1",
+      "walk_m": 16.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "287 Q48S2",
+      "walk_m": 19.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "287 Q48S3",
+      "walk_m": 19.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "288 Q48S0",
+      "walk_m": 16.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "288 Q48S1",
+      "walk_m": 16.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "288 Q48S2",
+      "walk_m": 19.37,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "288 Q48S3",
+      "walk_m": 19.37,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "289 Q48S0",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "289 Q48S1",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "289 Q48S2",
+      "walk_m": 19.35,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "289 Q48S3",
+      "walk_m": 19.35,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "290 Q48S0",
+      "walk_m": 16.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "290 Q48S1",
+      "walk_m": 16.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "290 Q48S2",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "290 Q48S3",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "291 Q48S0",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "291 Q48S1",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "291 Q48S2",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "291 Q48S3",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "292 Q48S0",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "292 Q48S1",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "292 Q48S2",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "292 Q48S3",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "293 Q48S0",
+      "walk_m": 16.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "293 Q48S1",
+      "walk_m": 16.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "293 Q48S2",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "293 Q48S3",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "294 Q51S0",
+      "walk_m": 16.6,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "294 Q51S1",
+      "walk_m": 16.6,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "294 Q51S2",
+      "walk_m": 19.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "294 Q51S3",
+      "walk_m": 19.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "295 Q51S0",
+      "walk_m": 16.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "295 Q51S1",
+      "walk_m": 16.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "295 Q51S2",
+      "walk_m": 19.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "295 Q51S3",
+      "walk_m": 19.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "296 Q51S0",
+      "walk_m": 16.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "296 Q51S1",
+      "walk_m": 16.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "296 Q51S2",
+      "walk_m": 19.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "296 Q51S3",
+      "walk_m": 19.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "605 Q51S0",
+      "walk_m": 16.57,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "605 Q51S1",
+      "walk_m": 16.57,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "605 Q51S2",
+      "walk_m": 19.49,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "605 Q51S3",
+      "walk_m": 19.49,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "606 Q51S0",
+      "walk_m": 16.56,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "606 Q51S1",
+      "walk_m": 16.56,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "606 Q51S2",
+      "walk_m": 19.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "606 Q51S3",
+      "walk_m": 19.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "607 Q51S0",
+      "walk_m": 16.56,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "607 Q51S1",
+      "walk_m": 16.56,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "607 Q51S2",
+      "walk_m": 19.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "607 Q51S3",
+      "walk_m": 19.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "613 Q51S0",
+      "walk_m": 16.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "613 Q51S1",
+      "walk_m": 16.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "613 Q51S2",
+      "walk_m": 19.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "613 Q51S3",
+      "walk_m": 19.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "614 Q51S0",
+      "walk_m": 16.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "614 Q51S1",
+      "walk_m": 16.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "614 Q51S2",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "614 Q51S3",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "615 Q51S0",
+      "walk_m": 16.53,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "615 Q51S1",
+      "walk_m": 16.53,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "615 Q51S2",
+      "walk_m": 19.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "615 Q51S3",
+      "walk_m": 19.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "616 Q51S0",
+      "walk_m": 16.53,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "616 Q51S1",
+      "walk_m": 16.53,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "616 Q51S2",
+      "walk_m": 19.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "616 Q51S3",
+      "walk_m": 19.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "618 Q51S0",
+      "walk_m": 16.52,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "618 Q51S1",
+      "walk_m": 16.52,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "618 Q51S2",
+      "walk_m": 19.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "618 Q51S3",
+      "walk_m": 19.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "619 Q51S0",
+      "walk_m": 16.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "619 Q51S1",
+      "walk_m": 16.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "619 Q51S2",
+      "walk_m": 19.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "619 Q51S3",
+      "walk_m": 19.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "620 Q51S0",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "620 Q51S1",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "620 Q51S2",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "620 Q51S3",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "621 Q51S0",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "621 Q51S1",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "621 Q51S2",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "621 Q51S3",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "622 Q51S0",
+      "walk_m": 16.49,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "622 Q51S1",
+      "walk_m": 16.49,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "622 Q51S2",
+      "walk_m": 19.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "622 Q51S3",
+      "walk_m": 19.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "623 Q51S0",
+      "walk_m": 16.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "623 Q51S1",
+      "walk_m": 16.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "623 Q51S2",
+      "walk_m": 19.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "623 Q51S3",
+      "walk_m": 19.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "624 Q51S0",
+      "walk_m": 16.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "624 Q51S1",
+      "walk_m": 16.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "624 Q51S2",
+      "walk_m": 19.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "624 Q51S3",
+      "walk_m": 19.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "625 Q51S0",
+      "walk_m": 16.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "625 Q51S1",
+      "walk_m": 16.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "625 Q51S2",
+      "walk_m": 19.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "625 Q51S3",
+      "walk_m": 19.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "626 Q51S0",
+      "walk_m": 16.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "626 Q51S1",
+      "walk_m": 16.47,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "626 Q51S2",
+      "walk_m": 19.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "626 Q51S3",
+      "walk_m": 19.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "628 Q51S0",
+      "walk_m": 16.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "628 Q51S1",
+      "walk_m": 16.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "628 Q51S2",
+      "walk_m": 19.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "628 Q51S3",
+      "walk_m": 19.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "629 Q51S0",
+      "walk_m": 16.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "629 Q51S1",
+      "walk_m": 16.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "629 Q51S2",
+      "walk_m": 19.37,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "629 Q51S3",
+      "walk_m": 19.37,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "630 Q51S0",
+      "walk_m": 16.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "630 Q51S1",
+      "walk_m": 16.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "630 Q51S2",
+      "walk_m": 19.37,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "630 Q51S3",
+      "walk_m": 19.37,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "631 Q51S0",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "631 Q51S1",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "631 Q51S2",
+      "walk_m": 19.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "631 Q51S3",
+      "walk_m": 19.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "632 Q51S0",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "632 Q51S1",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "632 Q51S2",
+      "walk_m": 19.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "632 Q51S3",
+      "walk_m": 19.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "633 Q51S0",
+      "walk_m": 16.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "633 Q51S1",
+      "walk_m": 16.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "633 Q51S2",
+      "walk_m": 19.35,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "633 Q51S3",
+      "walk_m": 19.35,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "634 Q51S0",
+      "walk_m": 16.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "634 Q51S1",
+      "walk_m": 16.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "634 Q51S2",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "634 Q51S3",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "635 Q51S0",
+      "walk_m": 16.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "635 Q51S1",
+      "walk_m": 16.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "635 Q51S2",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "635 Q51S3",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "636 Q51S0",
+      "walk_m": 16.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "636 Q51S1",
+      "walk_m": 16.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "636 Q51S2",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "636 Q51S3",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "637 Q51S0",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "637 Q51S1",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "637 Q51S2",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "637 Q51S3",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "638 Q51S0",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "638 Q51S1",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "638 Q51S2",
+      "walk_m": 19.32,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "638 Q51S3",
+      "walk_m": 19.32,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "639 Q51S0",
+      "walk_m": 16.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "639 Q51S1",
+      "walk_m": 16.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "639 Q51S2",
+      "walk_m": 19.32,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "639 Q51S3",
+      "walk_m": 19.32,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "640 Q51S0",
+      "walk_m": 16.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "640 Q51S1",
+      "walk_m": 16.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "640 Q51S2",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "640 Q51S3",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "641 Q51S0",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "641 Q51S1",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "641 Q51S2",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "641 Q51S3",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "642 Q51S0",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "642 Q51S1",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "642 Q51S2",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "642 Q51S3",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "643 Q51S0",
+      "walk_m": 16.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "643 Q51S1",
+      "walk_m": 16.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "643 Q51S2",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "643 Q51S3",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "644 Q51S0",
+      "walk_m": 16.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "644 Q51S1",
+      "walk_m": 16.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "644 Q51S2",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "644 Q51S3",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "269 Q57S0",
+      "walk_m": 16.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "269 Q57S1",
+      "walk_m": 16.59,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "269 Q57S2",
+      "walk_m": 19.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "269 Q57S3",
+      "walk_m": 19.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "270 Q57S0",
+      "walk_m": 16.56,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "270 Q57S1",
+      "walk_m": 16.56,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "270 Q57S2",
+      "walk_m": 19.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "270 Q57S3",
+      "walk_m": 19.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "271 Q57S0",
+      "walk_m": 16.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "271 Q57S1",
+      "walk_m": 16.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "271 Q57S2",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "271 Q57S3",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "272 Q57S0",
+      "walk_m": 16.52,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "272 Q57S1",
+      "walk_m": 16.52,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "272 Q57S2",
+      "walk_m": 19.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "272 Q57S3",
+      "walk_m": 19.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "273 Q57S0",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "273 Q57S1",
+      "walk_m": 16.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "273 Q57S2",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "273 Q57S3",
+      "walk_m": 19.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "274 Q57S0",
+      "walk_m": 16.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "274 Q57S1",
+      "walk_m": 16.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "274 Q57S2",
+      "walk_m": 19.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "274 Q57S3",
+      "walk_m": 19.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "275 Q57S0",
+      "walk_m": 16.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "275 Q57S1",
+      "walk_m": 16.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "275 Q57S2",
+      "walk_m": 19.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "275 Q57S3",
+      "walk_m": 19.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "276 Q57S0",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "276 Q57S1",
+      "walk_m": 16.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "276 Q57S2",
+      "walk_m": 19.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "276 Q57S3",
+      "walk_m": 19.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "277 Q57S0",
+      "walk_m": 16.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "277 Q57S1",
+      "walk_m": 16.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "277 Q57S2",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "277 Q57S3",
+      "walk_m": 19.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "278 Q57S0",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "278 Q57S1",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "278 Q57S2",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "278 Q57S3",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "279 Q57S0",
+      "walk_m": 16.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "279 Q57S1",
+      "walk_m": 16.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "279 Q57S2",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "279 Q57S3",
+      "walk_m": 19.31,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "280 Q57S0",
+      "walk_m": 16.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "280 Q57S1",
+      "walk_m": 16.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "280 Q57S2",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "280 Q57S3",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "261 Q59S0",
+      "walk_m": 16.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "261 Q59S1",
+      "walk_m": 16.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "261 Q59S2",
+      "walk_m": 19.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "261 Q59S3",
+      "walk_m": 19.5,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "262 Q59S0",
+      "walk_m": 16.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "262 Q59S1",
+      "walk_m": 16.55,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "262 Q59S2",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "262 Q59S3",
+      "walk_m": 19.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "263 Q59S0",
+      "walk_m": 16.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "263 Q59S1",
+      "walk_m": 16.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "263 Q59S2",
+      "walk_m": 19.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "263 Q59S3",
+      "walk_m": 19.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "264 Q59S0",
+      "walk_m": 16.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "264 Q59S1",
+      "walk_m": 16.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "264 Q59S2",
+      "walk_m": 19.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "264 Q59S3",
+      "walk_m": 19.4,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "265 Q59S0",
+      "walk_m": 16.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "265 Q59S1",
+      "walk_m": 16.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "265 Q59S2",
+      "walk_m": 19.37,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "265 Q59S3",
+      "walk_m": 19.37,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "266 Q59S0",
+      "walk_m": 16.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "266 Q59S1",
+      "walk_m": 16.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "266 Q59S2",
+      "walk_m": 19.35,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "266 Q59S3",
+      "walk_m": 19.35,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "267 Q59S0",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "267 Q59S1",
+      "walk_m": 16.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "267 Q59S2",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "267 Q59S3",
+      "walk_m": 19.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "268 Q59S0",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "268 Q59S1",
+      "walk_m": 16.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 14,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "268 Q59S2",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "268 Q59S3",
+      "walk_m": 19.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 16,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "version": "0.10.3",
+  "airport": "ZUTF",
+  "rawRows": 83,
+  "distinctIDs": 83,
+  "comparedIDs": 83,
+  "validCoordinatePairs": 0,
+  "missing": [],
+  "extra": [],
+  "parkingIndexMismatch": {},
+  "maxDisplacementM": null,
+  "medianDisplacementM": null,
+  "revisedStandsM": {
+    "108L": null,
+    "120": null,
+    "139": null,
+    "204": null
+  },
+  "allDisplacementsM": {},
+  "interpretation": "Facility records vs XML. Coordinates outside the region are invalid and excluded. No displacement can be reported if validCoordinatePairs is zero. This does not verify active guidance."
+}

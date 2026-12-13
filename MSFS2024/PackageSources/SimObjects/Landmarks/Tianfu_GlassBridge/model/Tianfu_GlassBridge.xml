@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModelInfo version="1.1" guid="{382C15D8-6EA4-5698-A5A1-5BAC3B1EDCBA}">
+  <LODS>
+    <LOD MinSize="48" ModelFile="Tianfu_GlassBridge_LOD00.gltf" />
+    <LOD MinSize="18" ModelFile="Tianfu_GlassBridge_LOD01.gltf" />
+    <LOD MinSize="5" ModelFile="Tianfu_GlassBridge_LOD02.gltf" />
+    <LOD MinSize="0" ModelFile="Tianfu_GlassBridge_LOD03.gltf" />
+  </LODS>
+  <IKChain Name="IK_MainHandle">
+    <Start>Turntable</Start>
+    <End>HeadPivot</End>
+    <TranslationSpeed>0.401</TranslationSpeed>
+    <RotationSpeed>3.45</RotationSpeed>
+  </IKChain>
+  <IKChain Name="IK_SecondaryHandle">
+    <Start>Cabin</Start>
+    <End>CabinSeal</End>
+    <TranslationSpeed>0.457</TranslationSpeed>
+    <RotationSpeed>23.0</RotationSpeed>
+  </IKChain>
+  <IKChain Name="IK_WheelsGroundLock">
+    <Start>LegAxis</Start>
+    <End>Pavement</End>
+    <TranslationSpeed>8.01</TranslationSpeed>
+    <RotationSpeed>79.0</RotationSpeed>
+  </IKChain>
+  <IKConstraint>
+    <Node>Turntable</Node>
+    <Bank min="-14.1" max="9.57" />
+    <Heading />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>Slide1</Node>
+    <X min="1.14" max="10.82" />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>Slide2</Node>
+    <X min="0.472" max="10.971" />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>Slide3</Node>
+    <X min="0.433" max="10.927" />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>Cabin</Node>
+    <Pitch />
+    <Bank />
+    <Heading />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>LegAxis</Node>
+  </IKConstraint>
+  <IKConstraint>
+    <Node>RunningGear</Node>
+    <X min="1.015" max="6.8" />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>Pavement</Node>
+  </IKConstraint>
+</ModelInfo>

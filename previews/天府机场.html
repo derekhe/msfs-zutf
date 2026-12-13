@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>成都天府国际机场 · ZUTF</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 40'%3E%3Crect width='44' height='40' fill='%23111b26' rx='8'/%3E%3Cpath d='M3 7Q16 8 17 20Q18 31 4 33M41 7Q28 8 27 20Q26 31 40 33M17 20H2M27 20H42' fill='none' stroke='%23eebd6f' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--ink:#e6e9e6;--dim:#a0abb6;--line:#344351;--gold:#eebd6f;--panel:#111b26;--sky:#86cee6}
+*{box-sizing:border-box}
+html,body{margin:0;background:#0c131c;color:var(--ink);font:15px/1.56 'Microsoft YaHei UI','Microsoft YaHei',sans-serif}
+body{min-height:100vh;display:flex;flex-direction:column}
+h1,h2,p{margin:0}button,a{font:inherit;cursor:pointer;color:inherit}button{padding:0;background:none;border:none}a{text-decoration:none}a:hover,button:hover{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}button{touch-action:manipulation}
+header,nav,.bar,.info,.right,#strip,footer,.buttons,.count{display:flex;align-items:center}header,footer{padding:0 3vw;justify-content:space-between;gap:20px}header{min-height:76px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.bar{gap:20px}.brand{font:600 24px/1.15 "Segoe UI",sans-serif;letter-spacing:4px;color:var(--gold);display:flex;gap:12px}.brand svg{width:31px;height:30px}h1{font-size:17px;letter-spacing:.1em;padding-left:20px;border-left:1px solid var(--line);font-weight:500}
+nav{gap:24px;align-self:stretch;overflow:auto}nav button{color:var(--dim);font-size:14px;border-bottom:2px solid transparent;padding:14px 0 12px;align-self:stretch;white-space:nowrap}nav button[aria-selected=true]{color:var(--ink);border-color:var(--gold)}
+main{margin:auto;width:min(94%,1620px);padding:22px 0 12px;flex:1;display:flex;flex-direction:column;justify-content:center}
+#stage{position:relative;height:max(330px,calc(100dvh - 332px));max-height:1080px;width:100%;background:#090f16;display:grid;place-items:center;overflow:hidden}
+#stage>img,#stage video,.compare{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0;user-select:none}
+#stage video{background:#000}.compare{margin:auto;overflow:hidden;--p:50%;touch-action:none}.compare img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.compare .top{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.compare b{position:absolute;left:var(--p);width:2px;height:100%;background:white;box-shadow:0 0 6px #0009;pointer-events:none}.compare b::after{content:"‹  ›";position:absolute;top:50%;width:48px;height:48px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;transform:translate(-50%,-50%);background:#0b1319ce;font:24px sans-serif;white-space:pre}
+.compare input{position:absolute;inset:0;margin:0;opacity:0;cursor:ew-resize;width:100%;height:100%}.compare:focus-within{outline:2px solid var(--gold);outline-offset:-2px}
+.stageBtn{position:absolute;top:50%;translate:0 -50%;background:#0d1821a8;line-height:0;width:48px;height:62px;display:flex;align-items:center;justify-content:center;border:1px solid #fff2;transition:.16s}.stageBtn:hover{background:#101b26e3}.stageBtn svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.6}.prev{left:14px}.next{right:14px}.next svg{transform:rotate(180deg)}
+#stage:fullscreen{max-height:none;background:#030609;width:100%;height:100%}
+.info{justify-content:space-between;padding:15px 0 18px;gap:18px}.info section{flex:1}h2{font-size:19px;font-weight:500;letter-spacing:.05em}.info p{font-size:13px;color:var(--dim);margin-top:3px}.count{gap:9px;font:16px/1.4 Consolas,monospace;white-space:nowrap;align-self:flex-start;margin-top:5px}.count strong{color:var(--gold);font-weight:500}.count span{color:#798b9d;font-size:14px}
+.right{gap:25px}.label{font-size:12px;color:var(--sky);letter-spacing:.055em;white-space:nowrap}.buttons{gap:20px;font-size:14px}.buttons button,.buttons a{display:flex;gap:7px;align-items:center;white-space:nowrap}.buttons svg{width:17px;height:17px;stroke:currentColor;stroke-width:1.65;fill:none}
+#strip{gap:12px;scroll-snap-type:x proximity;overflow-x:auto;align-items:flex-start;padding:2px 2px 9px;scrollbar-color:#475667 #0b1016;scrollbar-width:thin}#strip button{flex:1 0 120px;max-width:212px;text-align:left;scroll-snap-align:start}
+#strip img{width:100%;height:clamp(60px,8.8vh,104px);object-fit:cover;display:block;opacity:.64;border:2px solid transparent}#strip span{overflow:hidden;text-overflow:ellipsis;display:block;white-space:nowrap;font-size:12px;color:var(--dim);margin-top:5px}#strip button:hover img,#strip button[aria-current=true] img{opacity:1}
+#strip button[aria-current=true] img{border-color:var(--gold)}#strip button[aria-current=true] span{color:var(--gold)}
+footer{padding-top:12px;padding-bottom:13px;font-size:12px;color:var(--dim);border-top:1px solid var(--line)}footer a{color:#c2d1db}
+@media(max-width:1120px){header{padding-top:16px;gap:2px}nav{width:100%}.right{flex-direction:column;align-items:flex-end;gap:8px}.count{display:none}#stage{height:56vh}h1{font-size:16px}nav{gap:20px}}
+@media(max-width:660px){header{padding:14px 4vw 0;gap:6px}.bar{gap:11px}.brand{font-size:19px;letter-spacing:2px;gap:6px}.brand svg{width:24px;height:23px}h1{border:none;padding:0;font-size:15px}nav{gap:18px}nav button{font-size:13px;padding:10px 0}main{padding-top:12px;justify-content:flex-start;width:100%}#stage{height:63vw;min-height:0}.info{flex-direction:column;align-items:stretch;gap:11px;margin:0 4vw}h2{font-size:17px}.right{justify-content:space-between;flex-direction:row;align-items:center}.buttons{font-size:13px;gap:12px}.stageBtn{width:29px;height:41px}.prev{left:1vw}.next{right:1vw}.stageBtn svg{width:14px}#strip{padding:2px 4vw 12px}footer{flex-direction:column;align-items:flex-start;gap:4px}}
+</style>
+<header>
+<div class="bar"><div class="brand"><svg viewBox="0 0 44 40" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 7Q16 8 17 20Q18 31 4 33M41 7Q28 8 27 20Q26 31 40 33M17 20H2M27 20H42"/><circle cx="22" cy="11" r="4"/></svg>ZUTF</div><h1>成都天府国际机场</h1></div><nav aria-label="场景分类" role="tablist"></nav>
+</header>
+<main>
+<div id="stage" aria-label="机场作品预览"></div>
+<div class="info">
+<div class="count"><strong id="number"></strong><span id="total"></span></div>
+<section aria-live="polite"><h2></h2><p id="caption"></p></section>
+<div class="right"><span id="where" class="label"></span>
+<div class="buttons"><a id="full" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 5H4V20H19V13M10 14L21 3M13 3H21V11"/></svg>原文件</a><a id="also" target="_blank" rel="noopener">夜景</a><button id="fs"><svg viewBox="0 0 24 24"><path d="M9 3H3V9M15 3H21V9M3 15V21H9M15 21H21V15"/></svg>全屏</button></div></div>
+</div>
+<div id="strip" aria-label="选择视角"></div>
+</main>
+<footer><span>Blender 实景复原研究　·　个人模拟飞行场景　·　全部为离线渲染</span><span><a href="../docs/使用说明.md">工程说明</a>　　<a href="../docs/资料与精度.md">资料与精度</a></span></footer>
+<script>
+const data=[["航站楼",[["144","天府双翼","从机场南侧望向两座航站楼。左侧为 T1，右侧为 T2，环形酒店围合在中间。","144.png"],["106:107","同机位 · 昼与夜","拖动中间的分界线，对照银色屋顶和夜间照明。","106.png","107.png"],["01","航站区全貌","主楼和三条指廊随屋面一起展开。机坪中的样机只在 Blender 工程内展示。","01.png"],["132","落日余光","从空侧看双曲屋面与交通中心。","132.png"],["108","西侧主楼","从 T1 的上空望向中轴，能看到采光带的弧度和指廊交接。","108.png"],["134","立边与天窗","银灰金属板、压边和通长采光带。","134.png"],["128","三角庭院","屋顶开口与室内庭院的交界。","128.png"],["111","北侧进场","沿站前道路和水景进入航站区，停车楼分列中轴两侧。","111.png"],["146","站前夜色","从北侧回望两个航站楼，车道灯带沿交通中心展开。","146.png"],["05","出发车道","大挑檐下的出租车、落客岛与玻璃门厅。","05.png"],["24","落客层入夜","从 T2 的出发车道看 21 号门，挑檐下的灯带和门厅照明。","24.png"],["145","天府之眼","交通中心两侧的酒店和连廊。","145.png"]]],["机坪",[["151","143 与 144 号位","T1 南指廊。前景的自制样机停在 143 号位，右侧为 144 号廊桥。","151.png"],["152","T2 北侧机坪","291 号位与北指廊。","152.png"],["140","219 号桥","前景为 219 号位的双桥，后方可见 221 和 222 号桥。","140.png"],["87","登机桥侧面","看护栏、外置楼梯与桥下空调机组。","87.png"],["148","远机位接驳","262 号机位，摆渡车与客梯车。","148.png"],["141","桥下车道","沿航站楼一侧看廊桥下方的服务车道、支柱和标线。","141.png"],["137","机坪入夜","泛光灯下的设备和地面标线。","137.png"],["153","东侧远机坪","从 612 号清洗位看远机坪边缘。","153.png"]]],["航站楼内",[["124","G 岛值机","值机台、双语岛号与上方折面吊顶。","124.png"],["156","天府巷","T1 国际、港澳台出发。上方的木饰面和立体字参照现场照片。","156.png"],["154","国内出发","T2 风景灯箱，画面为 ImageGen 重新绘制的四幅四川风景。","154.png"],["13","中央商业庭","从扶梯一侧望向环形照明、巨幕和两层商铺。","13.png"],["159","熊猫书屋","按熊猫主题和木色陈列架设计的示意店面。","159.png"],["160","南指廊入口","T2 候机层，朝 230 至 252 号登机口方向。","160.png"],["119","成都欢迎您","到达层的熊猫装置与行李传送带。","119.png"],["66","空铁换乘","在交通中心换乘的公共空间。地铁和高铁站台局部为推测。","66.png"]]],["走到舱门",[["w1","22 号门","漫游工程 03 号路线，模拟视高约 1.62 米。","views/walk_03_1.png"],["w876","走向值机岛","从出发层门厅走向值机区。","views/walk_03_876.png"],["w2254","出发通道","从值机大厅经过国内出发标识。","views/walk_03_2254.png"],["w3009","扶梯下行","从 4 层到达 3 层，南指廊在右侧。","views/walk_03_3009.png"],["w4288","向右分流","经过中央商业庭，沿吊牌继续走。","views/walk_03_4288.png"],["w7455","南指廊","沿玻璃幕墙与自动步道继续前行。","views/walk_03_7455.png"],["w9481","233 / 234 号口","到达共用固定端入口，选择 233 号位登机。","views/walk_03_9481.png"],["w10366","固定段","沿玻璃廊桥坡道下行。","views/walk_03_10366.png"],["w10938","玻璃活动段","233 号桥已按对接演示的最终姿态伸出。","views/walk_03_10938.png"],["w11363","桥头转弯","对准样机的前舱门。","views/walk_03_11363.png"],["w11406","客舱入口","体验在样机舱门处结束，更多路线见独立漫游工程。","views/walk_03_11406.png"]]],["到达换乘",[["r11_1850","T1 · 国际到达","从 114 号桥进入二层到达通道。前方吊牌指向入境和行李提取区。","views/walk_11_1850.png"],["r12_10316","T2 · 前往交通中心","在到达层沿绿色导向牌前往综合交通中心。","views/walk_12_10316.png"],["r08_5540","捷运 · T2 站台","由 T2 转入地下捷运层。站台屏蔽门与柱距为示意，乘车过程在漫游中切换至对侧车站。","views/walk_08_5540.png"],["r13_7825","国内到达 · 捷运换楼","从 T1 国内到达通道转入捷运，画面取自到达 T2 后前往行李厅的路径。","views/walk_13_7825.png"],["r14_9470","陆侧 · 转入 T1","从交通中心向 T1 出发厅上行，透过扶梯井看向上方的菱形吊顶。","views/walk_14_9470.png"],["r04_6568","46 号口 · 摆渡出发","旅客从 T2 三层换乘电梯到一层，前往 46 号候车口。","views/walk_04_6568.png"],["r20_3020","酒店入口 · 托运区","由交通中心二层到酒店公共入口，左侧可见自助托运区。柜台和前台的位置按照片估计。","views/walk_20_3020.png"],["r21_3180","云享酒店 · 前台","由 T2 一侧通往酒店，透过入口可见内院。前台和木饰面为近似复原。","views/walk_21_3180.png"]]],["进位视角",[["g108:n108","108L · 分叉桥","原本相邻桥挡住了进位视线。调整收拢角度、轴距和屏幕位置后，在 Blender 中重新装入游戏源模型查看。 拖动对照昼夜。","gate_108.png","gate_n108.png"],["g233:n233","233 · 进位","模拟左座眼位，距停车点 17.7 米。灯码由本机执行机场 WASM 模块所得。 拖动对照昼夜。","gate_233.png","gate_n233.png"],["g2233:n2233","233 · 横向修正","给模块输入偏移 1 米的模拟位置，检查屏幕方向和距离。 拖动对照昼夜。","gate_2233.png","gate_n2233.png"],["g4233:n4233","233 · 停止","停车点附近的停止指示。视图使用虚构机模的参考眼位。 拖动对照昼夜。","gate_4233.png","gate_n4233.png"],["g6233:n6233","233 · 越位","模拟超过停车点 2 米。此图仅验证引导屏的逻辑与造型。 拖动对照昼夜。","gate_6233.png","gate_n6233.png"],["g120:n120","120 · T1 中指廊","驾驶舱高度看向共用固定端。廊桥保持收拢。 拖动对照昼夜。","gate_120.png","gate_n120.png"],["g139:n139","139 · T1 南指廊","139 和 140 的两座桥向不同方向展开，固定端已加宽。 拖动对照昼夜。","gate_139.png","gate_n139.png"],["g204:n204","204 · T2 北指廊","从停机引导线看两座桥的初始姿态。机坪底面和天空由 Blender 提供。 拖动对照昼夜。","gate_204.png","gate_n204.png"],["g262:n262","262 · 摆渡机位","驾驶舱高度看远机位标线，车辆与旅客由模拟器调度。 拖动对照昼夜。","gate_262.png","gate_n262.png"]]],["影片",[["m0","天府 · 从双翼到舱门","Blender 三维镜头，包含双楼日夜切换、进位引导、活动桥和旅客登机。","ZUTF_Tianfu.mp4","views/ZUTF_Tianfu_poster.png"],["m4","233 号位 · 进位","模拟输入偏右 0.89 米后逐步回到中线。灯码取自本机运行的机场 WASM，画面以两倍速度播放。","233_Docking.mp4","views/233_Docking_poster.png"],["m1","233 号位 · 靠桥","自制样机，桥头姿态和接触点依据离线求解。动画时间经过压缩。","233_Jetway.mp4","views/233_Jetway_poster.png"],["m2","双楼 · 日夜航拍","同一条三维相机轨迹，白天与蓝调时刻在重合帧中交替。","ZUTF_Overflight.mp4","views/ZUTF_Overflight_poster.png"],["m3","233 号位 · 登机","从旅客视高沿活动桥走向前舱。","233_Boarding.mp4","views/233_Boarding_poster.png"]]]];
+const q=s=>document.querySelector(s),stage=q('#stage'),strip=q('#strip'),nav=q('nav');
+let group=0,photo=0;
+const pad=n=>String(n).padStart(2,'0');
+const img=(file,title)=>{const e=document.createElement('img');e.src=file;e.alt=title||'';e.draggable=false;return e};
+function button(root,label,fn){
+ const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',label);b.onclick=fn;root.appendChild(b);return b;
+}
+function changeGroup(n,p=0){
+ group=n;strip.replaceChildren();strip.scrollLeft=0;
+ [...nav.children].forEach((el,i)=>el.setAttribute('aria-selected',String(i===n)));
+ data[n][1].forEach(([id,title,,file,other],i)=>{
+  const b=button(strip,title,()=>view(i)),t=document.createElement('span');
+  t.textContent=title;
+  b.append(img(id.startsWith('m')?other:file,''),t);
+ });
+ view(p)
+}
+function resize(){
+ const slide=stage.querySelector('.compare');if(!slide)return;
+ const image=slide.querySelector('.top'),ratio=image.naturalWidth/image.naturalHeight||1.6;
+ const width=Math.min(stage.clientWidth,stage.clientHeight*ratio);slide.style.width=width+'px';slide.style.height=width/ratio+'px'
+}
+function view(n){
+ const items=data[group][1];photo=(n+items.length)%items.length;
+ const prior=stage.querySelector('video');
+ if(prior){prior.pause();prior.removeAttribute('src');prior.load()}
+ const [id,title,text,file,other]=items[photo];stage.replaceChildren();
+ if(id.startsWith('m')){
+  const v=document.createElement('video');v.controls=true;v.playsInline=true;v.src=file;v.poster=other;v.preload='metadata';stage.appendChild(v)
+ }else if(other){
+  const slide=document.createElement('div');slide.className='compare';stage.appendChild(slide);
+  const day=img(file,title+' 日景'),control=document.createElement('input');day.className='top';control.type='range';control.min='0';control.max='100';control.value='54';control.setAttribute('aria-label','日景占比');
+  day.onload=resize;
+  control.oninput=()=>slide.style.setProperty('--p',control.value+'%');slide.append(img(other,title+' 夜景'),day,document.createElement('b'),control);control.oninput();resize()
+ }else stage.appendChild(img(file,title));
+ if(items.length>1)[-1,1].forEach(i=>{
+  const b=button(stage,i>0?'下一张':'上一张',()=>view(photo+i));b.className='stageBtn '+(i>0?'next':'prev');
+  b.innerHTML='<svg viewBox="0 0 24 24"><path d="M17 3L7 12L17 21"/></svg>'
+ });
+ const compare=other&&!id.startsWith('m');
+ q('#full').href=file;q('#full').lastChild.textContent=compare?'日景':'原文件';
+ q('#also').style.display=compare?'inline-flex':'none';q('#also').href=compare?other:file;
+ q('#number').textContent=pad(photo+1);q('#total').textContent='/ '+pad(items.length);
+ q('h2').textContent=title;q('#caption').textContent=text;
+ q('#where').textContent=id.startsWith('m')?'Blender · 离线动画':id.startsWith('g')?'机坪观察 · 第 '+id.split(':')[0].slice(1)+' 帧':id.startsWith('r')?'漫游 '+id.slice(1,3)+' · 第 '+id.slice(4)+' 帧':id.startsWith('w')?'漫游 03 · 第 '+id.slice(1)+' 帧':'主场景 · 第 '+id.replace(':',' / ')+' 帧';
+ [...strip.children].forEach((b,i)=>b.setAttribute('aria-current',String(i===photo)));
+ const selected=strip.children[photo];if(selected.offsetLeft+selected.offsetWidth>strip.scrollLeft+strip.clientWidth||selected.offsetLeft<strip.scrollLeft)strip.scrollTo({left:selected.offsetLeft-strip.offsetLeft-strip.clientWidth/2+selected.offsetWidth/2,behavior:'smooth'});
+ const hash='#'+group+'-'+photo;
+ try{history.replaceState(null,'',hash)}catch{location.hash=hash}
+}
+data.forEach(([name],n)=>{const t=button(nav,name,()=>changeGroup(n));t.setAttribute('role','tab');t.textContent=name});
+q('#fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():stage.requestFullscreen();
+window.addEventListener('resize',resize);document.addEventListener('fullscreenchange',resize);
+window.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]')||e.target.matches('input,video')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key===' '&&e.target===document.body&&stage.querySelector('video')){
+  e.preventDefault();const v=stage.querySelector('video');v.paused?v.play():v.pause()
+ }
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();view(photo+(e.key==='ArrowRight'?1:-1))}
+ if(e.key==='f')q('#fs').click()
+});
+const [g,p]=location.hash.slice(1).split('-').map(Number);
+if(data.length)changeGroup(data[g]?.[1]?.[p]?g:0,data[g]?.[1]?.[p]?p:0)
+</script>
+<style>
+#standOpen{display:flex;align-items:center;gap:8px;padding:6px 12px;font-size:13px;border:1px solid #637077;color:var(--ink);border-radius:5px;white-space:nowrap}
+#standOpen svg{width:15px;height:15px;color:var(--gold)}
+#standOpen:hover,#lookup button:hover,#lookup button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+#lookup{position:fixed;inset:0;margin:auto;width:min(825px,94vw);max-width:none;max-height:94dvh;overflow:auto;padding:0;color:var(--ink);border:1px solid #52616f;background:#111c27;border-radius:11px;box-shadow:0 25px 105px #0009}
+#lookup::backdrop{background:#04090ec9}
+#lookup [hidden]{display:none!important}
+.lk-top,.lk-bar,.lk-wrap,.lk-controls,.lk-results button,.lk-links,.lk-tabs,.lk-steps{display:flex;align-items:center}
+.lk-top,.lk-bar{justify-content:space-between;gap:14px}
+.lk-top{padding:20px 24px 15px}
+#lkTitle{font-size:18px;line-height:1.5;font-weight:550}
+.lk-sub,#lookup small,#lkType{font-size:12px;color:#acbfcd;line-height:1.6}
+.lk-tabs{border-bottom:1px solid var(--line);padding:0 24px;gap:28px}
+.lk-tabs button{border-bottom:2px solid transparent;padding:8px 0;color:#c4cdd1;font-size:14px}
+#lkClose{width:35px;height:35px;font:lighter 26px/1 'Segoe UI',sans-serif;color:var(--dim)}
+.lk-controls{gap:10px;padding:18px 24px 14px}
+#lookup input,#lookup select{padding:10px 13px;background:#0b141d;color:var(--ink);font:inherit;font-size:14px;border:1px solid #435363;border-radius:5px;min-width:0}
+#lookup input{flex:1}#lookup select{max-width:45%}
+.lk-wrap{align-items:stretch;padding:0 24px 20px;gap:26px}
+.lk-results{width:34%;border:1px solid var(--line);border-radius:6px;overflow:hidden;flex:none;align-self:flex-start}
+.lk-results>small{display:block;padding:8px 13px;background:#1a2937}
+#lkChoices{max-height:min(37vh,315px);overflow:auto;scrollbar-width:thin;scrollbar-color:#576a7c transparent}
+.lk-results button{width:100%;justify-content:space-between;border-left:3px solid transparent;border-top:1px solid #243442;padding:9px 13px;font:600 16px/1.4 'Segoe UI',sans-serif}
+.lk-results button:hover,.lk-results button[aria-pressed=true]{background:#243341}
+#lkView{flex:1;min-width:0;padding:8px 4px 0}
+#lkStand{font:600 40px/1.2 'Segoe UI',sans-serif;color:var(--gold);letter-spacing:1px}
+#lkType{font-size:15px;display:block}
+#lkView dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;padding:13px 0;border-block:1px solid var(--line);font-size:14px;margin:14px 0}
+#lkView dt{color:#a8bbc9}#lkView dd{margin:0;font-variant-numeric:tabular-nums}
+.lk-steps{align-items:stretch;gap:18px;flex-wrap:wrap;margin:8px 0 14px;font-variant-numeric:tabular-nums}
+.lk-steps span{font:600 18px/1.6 'Segoe UI',sans-serif}
+.lk-steps small{display:block;font-weight:400}
+.lk-links{gap:14px;flex-wrap:wrap}
+.lk-links button{font-size:13px;color:var(--gold);border-bottom:1px solid #957b4e;padding:3px 0}
+#lkRadio{padding:6px 24px 18px}
+#lkRadio section{display:grid;grid-template-columns:156px 1fr;align-items:baseline;padding:16px 0;column-gap:15px}
+#lkRadio section+section{border-top:1px solid var(--line)}
+#lkRadio strong{font-size:13px;color:#b4c8d7;font-weight:500}
+#lkRadio div{display:flex;gap:8px 16px;flex-wrap:wrap;font:500 16px/1.55 Consolas,monospace}
+#lkRadio em{font-style:normal;color:var(--gold)}
+#lkNote{display:block;padding:12px 24px;background:#0c161f}
+@media(max-width:1120px){.bar{width:100%}#standOpen{margin-left:auto}}
+@media(max-width:660px){#standOpen{padding:6px 8px;font-size:12px;gap:4px}.lk-top{padding:15px 14px 9px}.lk-controls{padding:12px 14px}.lk-tabs{padding:0 14px}.lk-wrap{gap:14px;flex-direction:column;padding:0 14px 15px}
+.lk-results{width:100%}.lk-results>small{padding:6px 10px}#lkChoices{max-height:min(22vh,146px);display:grid;grid-template-columns:repeat(2,1fr);align-content:start}#lkChoices button{padding:8px 9px;font-size:15px}
+#lkStand{font-size:32px}#lkView{padding:0}#lkView dl{margin:9px 0;gap:5px 18px;padding:9px 0;font-size:13px}.lk-steps{margin:4px 0 7px;gap:16px}
+#lkRadio{padding:4px 14px 16px}#lkRadio section{grid-template-columns:1fr;gap:6px;padding:11px 0}#lkRadio div{gap:4px 12px;font-size:15px}#lkNote{padding:10px 14px}}
+@media(max-width:410px){#standOpen svg{display:none}.bar h1{font-size:13px;letter-spacing:0}.bar .brand{font-size:16px;letter-spacing:1px}.bar{gap:7px}}
+#lkWalk{padding:18px 24px 20px}
+#lookup #routeChoice{max-width:100%;width:100%;font-weight:550}
+#routeInfo{padding-top:15px}
+#routeInfo>p{line-height:1.8;font-size:14px;color:#d3dce4}
+#routeInfo ol{display:flex;flex-wrap:wrap;gap:8px 0;padding:12px 0 17px;list-style:none;font-size:14px;color:var(--gold);margin:0}
+#routeInfo li+li:before{content:'›';margin:0 10px;color:#8a9db0}
+#routeInfo .lk-times{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;padding-bottom:14px}
+.lk-times div{display:flex;align-items:center;gap:15px;border-top:1px solid var(--line);padding:8px 0;font-size:13px}
+.lk-times b{font-weight:400;width:54px;color:var(--gold);font-variant-numeric:tabular-nums}
+.lk-times time{margin-left:auto;color:#adbfcc;font:12px/1.5 Consolas,monospace}
+@media(max-width:660px){#routeInfo .lk-times{grid-template-columns:1fr}.lk-times div{padding:6px 0}#lkWalk{padding:14px}}
+</style>
+<dialog id="lookup" aria-labelledby="lkTitle">
+ <div class="lk-top"><div><h2 id="lkTitle">ZUTF　模拟器速查</h2><div class="lk-sub"></div></div><button type="button" id="lkClose" aria-label="关闭速查">×</button></div>
+ <div class="lk-tabs"><button type="button" id="lkStands" aria-pressed="true">查机位</button><button type="button" id="lkRouteTab" aria-pressed="false">旅客路线</button><button type="button" id="lkFrequencies" aria-pressed="false">通信频率</button></div>
+ <section id="lkFind">
+  <div class="lk-controls">
+   <input type="search" id="lkQuery" autocomplete="off" aria-label="按机位或登机口查找" placeholder="机位或登机口，如 233L" spellcheck="false">
+   <select id="lkKind" aria-label="机位用途"><option value="">全部用途</option><option value="bridge">廊桥</option><option value="remote">远机位摆渡</option><option value="freight">货运</option><option value="other">其他位置</option></select>
+  </div>
+  <div class="lk-wrap"><div class="lk-results">
+    <small id="lkCount" aria-live="polite"></small><div id="lkChoices" aria-label="可选机位"></div>
+   </div><div id="lkView" aria-live="polite"></div></div>
+ </section>
+ <section id="lkWalk" hidden>
+  <select id="routeChoice" aria-label="选择漫游场景"></select>
+  <div id="routeInfo" aria-live="polite"></div>
+ </section>
+ <section id="lkRadio" hidden></section>
+ <small id="lkNote">只供模拟飞行使用。翼展为建模参考值，地面标记不能单独选位。进位引导由机模和游戏状态共同决定。</small>
+</dialog>
+<script>
+(()=>{
+const book={"stands":[{"id":"101","group":"101","kind":"bridge","marks":"","span":36.0,"frame":101},{"id":"102","group":"102","kind":"bridge","marks":"","span":36.0,"frame":102},{"id":"103","group":"103","kind":"bridge","marks":"","span":36.0,"frame":103},{"id":"104","group":"104","kind":"bridge","marks":"","span":36.0,"frame":104},{"id":"105","group":"105","kind":"bridge","marks":"","span":36.0,"frame":105},{"id":"106","group":"106/107","kind":"bridge","marks":"106L/106R","span":80.0,"frame":106},{"id":"108L","group":"108/109","kind":"bridge","marks":"","span":36.0,"frame":108},{"id":"108R","group":"108/109","kind":"bridge","marks":"","span":36.0,"frame":1108},{"id":"110","group":"110","kind":"bridge","marks":"","span":36.0,"frame":110},{"id":"111","group":"111/112","kind":"bridge","marks":"111L/111R","span":68.5,"frame":111},{"id":"113","group":"113","kind":"bridge","marks":"","span":65.0,"frame":113},{"id":"114","group":"114","kind":"bridge","marks":"","span":65.0,"frame":114},{"id":"115","group":"115","kind":"bridge","marks":"","span":68.5,"frame":115},{"id":"116","group":"116","kind":"bridge","marks":"","span":65.0,"frame":116},{"id":"117","group":"117","kind":"bridge","marks":"","span":65.0,"frame":117},{"id":"118","group":"118","kind":"bridge","marks":"","span":68.5,"frame":118},{"id":"119","group":"119","kind":"bridge","marks":"","span":68.5,"frame":119},{"id":"120","group":"120/121","kind":"bridge","marks":"","span":36.0,"frame":120},{"id":"121","group":"120/121","kind":"bridge","marks":"","span":36.0,"frame":121},{"id":"122","group":"122","kind":"bridge","marks":"","span":36.0,"frame":122},{"id":"123","group":"123","kind":"bridge","marks":"","span":68.5,"frame":123},{"id":"124","group":"124","kind":"bridge","marks":"","span":36.0,"frame":124},{"id":"125","group":"125","kind":"bridge","marks":"","span":65.0,"frame":125},{"id":"126","group":"126","kind":"bridge","marks":"","span":68.5,"frame":126},{"id":"127","group":"127","kind":"bridge","marks":"","span":65.0,"frame":127},{"id":"128","group":"128","kind":"bridge","marks":"","span":68.5,"frame":128},{"id":"129","group":"129","kind":"bridge","marks":"","span":65.0,"frame":129},{"id":"130","group":"130","kind":"bridge","marks":"","span":68.5,"frame":130},{"id":"131","group":"131","kind":"bridge","marks":"","span":65.0,"frame":131},{"id":"132","group":"132/133","kind":"bridge","marks":"132L/132R","span":68.5,"frame":132},{"id":"134","group":"134","kind":"bridge","marks":"","span":65.0,"frame":134},{"id":"135","group":"135/136","kind":"bridge","marks":"135L/135R","span":80.0,"frame":135},{"id":"137L","group":"137/138","kind":"bridge","marks":"","span":36.0,"frame":137},{"id":"137R","group":"137/138","kind":"bridge","marks":"","span":36.0,"frame":1137},{"id":"139","group":"139/140","kind":"bridge","marks":"","span":36.0,"frame":139},{"id":"140","group":"139/140","kind":"bridge","marks":"","span":36.0,"frame":140},{"id":"141","group":"141","kind":"bridge","marks":"","span":36.0,"frame":141},{"id":"142","group":"142","kind":"bridge","marks":"","span":36.0,"frame":142},{"id":"143","group":"143","kind":"bridge","marks":"","span":36.0,"frame":143},{"id":"144","group":"144","kind":"bridge","marks":"","span":36.0,"frame":144},{"id":"145","group":"145","kind":"bridge","marks":"","span":36.0,"frame":145},{"id":"161","group":"161","kind":"remote","marks":"","span":36.0,"frame":161},{"id":"162","group":"162","kind":"remote","marks":"","span":36.0,"frame":162},{"id":"163","group":"163","kind":"remote","marks":"","span":36.0,"frame":163},{"id":"164","group":"164","kind":"remote","marks":"","span":36.0,"frame":164},{"id":"165","group":"165","kind":"remote","marks":"","span":48.0,"frame":165},{"id":"166","group":"166","kind":"remote","marks":"166L/166R","span":80.0,"frame":166},{"id":"167","group":"167","kind":"deicing","marks":"167L/167R","span":80.0,"frame":167},{"id":"168","group":"168","kind":"remote","marks":"","span":36.0,"frame":168},{"id":"169","group":"169","kind":"remote","marks":"","span":36.0,"frame":169},{"id":"170","group":"170","kind":"remote","marks":"","span":36.0,"frame":170},{"id":"171","group":"171","kind":"remote","marks":"","span":36.0,"frame":171},{"id":"172","group":"172","kind":"remote","marks":"","span":36.0,"frame":172},{"id":"173","group":"173","kind":"remote","marks":"","span":36.0,"frame":173},{"id":"174","group":"174","kind":"remote","marks":"","span":36.0,"frame":174},{"id":"175","group":"175","kind":"remote","marks":"175L/175R","span":68.5,"frame":175},{"id":"176","group":"176","kind":"remote","marks":"176L/176R","span":68.5,"frame":176},{"id":"177","group":"177","kind":"remote","marks":"177L/177R","span":68.5,"frame":177},{"id":"178","group":"178","kind":"remote","marks":"","span":65.0,"frame":178},{"id":"179","group":"179","kind":"remote","marks":"","span":36.0,"frame":179},{"id":"180","group":"180","kind":"remote","marks":"","span":36.0,"frame":180},{"id":"181","group":"181","kind":"remote","marks":"","span":36.0,"frame":181},{"id":"182","group":"182","kind":"remote","marks":"","span":36.0,"frame":182},{"id":"183","group":"183","kind":"remote","marks":"","span":36.0,"frame":183},{"id":"184","group":"184","kind":"remote","marks":"","span":65.0,"frame":184},{"id":"185","group":"185","kind":"remote","marks":"","span":36.0,"frame":185},{"id":"186","group":"186","kind":"remote","marks":"","span":36.0,"frame":186},{"id":"187","group":"187","kind":"remote","marks":"","span":36.0,"frame":187},{"id":"188","group":"188","kind":"remote","marks":"","span":36.0,"frame":188},{"id":"190","group":"190","kind":"engine_check","marks":"","span":52.0,"frame":190},{"id":"201","group":"201","kind":"bridge","marks":"","span":36.0,"frame":201},{"id":"202","group":"202","kind":"bridge","marks":"","span":36.0,"frame":202},{"id":"203","group":"203/204","kind":"bridge","marks":"","span":36.0,"frame":203},{"id":"204","group":"203/204","kind":"bridge","marks":"","span":36.0,"frame":204},{"id":"205","group":"205","kind":"bridge","marks":"","span":36.0,"frame":205},{"id":"206","group":"206/207","kind":"bridge","marks":"206L/206R","span":68.5,"frame":206},{"id":"208","group":"208","kind":"bridge","marks":"","span":65.0,"frame":208},{"id":"209","group":"209","kind":"bridge","marks":"","span":36.0,"frame":209},{"id":"210","group":"210","kind":"bridge","marks":"","span":36.0,"frame":210},{"id":"211","group":"211","kind":"bridge","marks":"","span":36.0,"frame":211},{"id":"212","group":"212/213","kind":"bridge","marks":"212L/212R","span":68.5,"frame":212},{"id":"214","group":"214","kind":"bridge","marks":"","span":65.0,"frame":214},{"id":"215","group":"215","kind":"bridge","marks":"","span":65.0,"frame":215},{"id":"216","group":"216","kind":"bridge","marks":"","span":68.5,"frame":216},{"id":"217","group":"217","kind":"bridge","marks":"","span":65.0,"frame":217},{"id":"218","group":"218","kind":"bridge","marks":"","span":65.0,"frame":218},{"id":"219","group":"219/220","kind":"bridge","marks":"219L/219R","span":68.5,"frame":219},{"id":"221","group":"221","kind":"bridge","marks":"","span":68.5,"frame":221},{"id":"222","group":"222","kind":"bridge","marks":"","span":36.0,"frame":222},{"id":"223","group":"223","kind":"bridge","marks":"","span":36.0,"frame":223},{"id":"224","group":"224/225","kind":"bridge","marks":"224L/224R","span":68.5,"frame":224},{"id":"226","group":"226","kind":"bridge","marks":"","span":36.0,"frame":226},{"id":"227","group":"227","kind":"bridge","marks":"","span":36.0,"frame":227},{"id":"228","group":"228","kind":"bridge","marks":"","span":36.0,"frame":228},{"id":"229","group":"229","kind":"bridge","marks":"","span":65.0,"frame":229},{"id":"230","group":"230/231","kind":"bridge","marks":"230L/230R","span":68.5,"frame":230},{"id":"232","group":"232","kind":"bridge","marks":"","span":65.0,"frame":232},{"id":"233","group":"233/234","kind":"bridge","marks":"233L/233R","span":68.5,"frame":233},{"id":"235","group":"235","kind":"bridge","marks":"","span":65.0,"frame":235},{"id":"236","group":"236","kind":"bridge","marks":"","span":65.0,"frame":236},{"id":"237","group":"237/238","kind":"bridge","marks":"237L/237R","span":68.5,"frame":237},{"id":"239","group":"239/240","kind":"bridge","marks":"239L/239R","span":68.5,"frame":239},{"id":"241","group":"241/242","kind":"bridge","marks":"241L/241R","span":80.0,"frame":241},{"id":"243","group":"243/244","kind":"bridge","marks":"243L/243R","span":68.5,"frame":243},{"id":"245","group":"245","kind":"bridge","marks":"","span":36.0,"frame":245},{"id":"246","group":"246","kind":"bridge","marks":"","span":36.0,"frame":246},{"id":"247","group":"247","kind":"bridge","marks":"","span":36.0,"frame":247},{"id":"248","group":"248","kind":"bridge","marks":"","span":36.0,"frame":248},{"id":"249","group":"249","kind":"bridge","marks":"","span":36.0,"frame":249},{"id":"250","group":"250","kind":"bridge","marks":"","span":36.0,"frame":250},{"id":"251","group":"251","kind":"bridge","marks":"","span":36.0,"frame":251},{"id":"252","group":"252","kind":"bridge","marks":"","span":36.0,"frame":252},{"id":"261","group":"261","kind":"remote","marks":"","span":36.0,"frame":261},{"id":"262","group":"262","kind":"remote","marks":"","span":36.0,"frame":262},{"id":"263","group":"263","kind":"remote","marks":"","span":36.0,"frame":263},{"id":"264","group":"264","kind":"remote","marks":"","span":36.0,"frame":264},{"id":"265","group":"265","kind":"remote","marks":"","span":36.0,"frame":265},{"id":"266","group":"266","kind":"remote","marks":"266L/266R","span":68.5,"frame":266},{"id":"267","group":"267","kind":"remote","marks":"","span":65.0,"frame":267},{"id":"268","group":"268","kind":"remote","marks":"268L/268R","span":68.5,"frame":268},{"id":"269","group":"269","kind":"remote","marks":"","span":36.0,"frame":269},{"id":"270","group":"270","kind":"remote","marks":"","span":36.0,"frame":270},{"id":"271","group":"271","kind":"remote","marks":"","span":36.0,"frame":271},{"id":"272","group":"272","kind":"remote","marks":"","span":36.0,"frame":272},{"id":"273","group":"273","kind":"remote","marks":"","span":36.0,"frame":273},{"id":"274","group":"274","kind":"remote","marks":"","span":36.0,"frame":274},{"id":"275","group":"275","kind":"remote","marks":"","span":36.0,"frame":275},{"id":"276","group":"276","kind":"remote","marks":"","span":65.0,"frame":276},{"id":"277","group":"277","kind":"remote","marks":"","span":65.0,"frame":277},{"id":"278","group":"278","kind":"remote","marks":"","span":65.0,"frame":278},{"id":"279","group":"279","kind":"remote","marks":"","span":48.0,"frame":279},{"id":"280","group":"280","kind":"remote","marks":"280L/280R","span":68.5,"frame":280},{"id":"281","group":"281","kind":"remote","marks":"","span":36.0,"frame":281},{"id":"282","group":"282","kind":"remote","marks":"","span":36.0,"frame":282},{"id":"283","group":"283","kind":"remote","marks":"","span":36.0,"frame":283},{"id":"284","group":"284","kind":"remote","marks":"","span":36.0,"frame":284},{"id":"285","group":"285","kind":"remote","marks":"","span":36.0,"frame":285},{"id":"286","group":"286","kind":"remote","marks":"","span":36.0,"frame":286},{"id":"287","group":"287","kind":"remote","marks":"","span":36.0,"frame":287},{"id":"288","group":"288","kind":"remote","marks":"","span":36.0,"frame":288},{"id":"289","group":"289","kind":"remote","marks":"","span":36.0,"frame":289},{"id":"290","group":"290","kind":"remote","marks":"","span":65.0,"frame":290},{"id":"291","group":"291","kind":"remote","marks":"","span":65.0,"frame":291},{"id":"292","group":"292","kind":"remote","marks":"","span":36.0,"frame":292},{"id":"293","group":"293","kind":"remote","marks":"","span":36.0,"frame":293},{"id":"294","group":"294","kind":"remote","marks":"","span":36.0,"frame":294},{"id":"295","group":"295","kind":"remote","marks":"","span":36.0,"frame":295},{"id":"296","group":"296","kind":"remote","marks":"","span":36.0,"frame":296},{"id":"500","group":"500","kind":"isolated","marks":"","span":80.0,"frame":500},{"id":"501","group":"501","kind":"freight","marks":"501L/501R","span":68.5,"frame":501},{"id":"502","group":"502","kind":"freight","marks":"","span":48.0,"frame":502},{"id":"503","group":"503","kind":"freight","marks":"","span":68.5,"frame":503},{"id":"504","group":"504","kind":"freight","marks":"504L/504R","span":80.0,"frame":504},{"id":"505","group":"505","kind":"freight","marks":"505L/505R","span":68.5,"frame":505},{"id":"506","group":"506","kind":"freight","marks":"506L/506R","span":68.5,"frame":506},{"id":"507","group":"507","kind":"freight","marks":"","span":48.0,"frame":507},{"id":"508","group":"508","kind":"freight","marks":"","span":68.5,"frame":508},{"id":"509","group":"509","kind":"freight","marks":"","span":68.5,"frame":509},{"id":"510","group":"510","kind":"freight","marks":"","span":68.5,"frame":510},{"id":"511","group":"511","kind":"freight","marks":"","span":68.5,"frame":511},{"id":"512","group":"512","kind":"freight","marks":"","span":80.0,"frame":512},{"id":"513","group":"513","kind":"freight","marks":"","span":68.5,"frame":513},{"id":"514","group":"514","kind":"freight","marks":"","span":48.0,"frame":514},{"id":"515","group":"515","kind":"freight","marks":"515L/515R","span":68.5,"frame":515},{"id":"601","group":"601","kind":"deicing","marks":"","span":36.0,"frame":601},{"id":"602","group":"602","kind":"deicing","marks":"","span":68.5,"frame":602},{"id":"603","group":"603","kind":"deicing","marks":"","span":68.5,"frame":603},{"id":"604","group":"604","kind":"deicing","marks":"","span":36.0,"frame":604},{"id":"605","group":"605","kind":"remote","marks":"","span":65.0,"frame":605},{"id":"606","group":"606","kind":"remote","marks":"","span":68.5,"frame":606},{"id":"607","group":"607","kind":"remote","marks":"607L/607R","span":68.5,"frame":607},{"id":"608","group":"608","kind":"washing","marks":"","span":36.0,"frame":608},{"id":"609","group":"609","kind":"washing","marks":"","span":36.0,"frame":609},{"id":"610","group":"610","kind":"washing","marks":"","span":36.0,"frame":610},{"id":"611","group":"611","kind":"washing","marks":"","span":65.0,"frame":611},{"id":"612","group":"612","kind":"washing","marks":"","span":65.0,"frame":612},{"id":"613","group":"613","kind":"remote","marks":"","span":36.0,"frame":613},{"id":"614","group":"614","kind":"remote","marks":"","span":36.0,"frame":614},{"id":"615","group":"615","kind":"remote","marks":"","span":36.0,"frame":615},{"id":"616","group":"616","kind":"remote","marks":"","span":36.0,"frame":616},{"id":"617","group":"617","kind":"engine_check","marks":"","span":65.0,"frame":617},{"id":"618","group":"618","kind":"remote","marks":"","span":36.0,"frame":618},{"id":"619","group":"619","kind":"remote","marks":"","span":36.0,"frame":619},{"id":"620","group":"620","kind":"remote","marks":"","span":36.0,"frame":620},{"id":"621","group":"621","kind":"remote","marks":"","span":65.0,"frame":621},{"id":"622","group":"622","kind":"remote","marks":"","span":65.0,"frame":622},{"id":"623","group":"623","kind":"remote","marks":"","span":36.0,"frame":623},{"id":"624","group":"624","kind":"remote","marks":"","span":36.0,"frame":624},{"id":"625","group":"625","kind":"remote","marks":"","span":36.0,"frame":625},{"id":"626","group":"626","kind":"remote","marks":"","span":36.0,"frame":626},{"id":"627","group":"627","kind":"engine_check","marks":"","span":65.0,"frame":627},{"id":"628","group":"628","kind":"remote","marks":"","span":48.0,"frame":628},{"id":"629","group":"629","kind":"remote","marks":"629L/629R","span":68.5,"frame":629},{"id":"630","group":"630","kind":"remote","marks":"630L/630R","span":68.5,"frame":630},{"id":"631","group":"631","kind":"remote","marks":"","span":65.0,"frame":631},{"id":"632","group":"632","kind":"remote","marks":"","span":36.0,"frame":632},{"id":"633","group":"633","kind":"remote","marks":"","span":36.0,"frame":633},{"id":"634","group":"634","kind":"remote","marks":"","span":36.0,"frame":634},{"id":"635","group":"635","kind":"remote","marks":"","span":36.0,"frame":635},{"id":"636","group":"636","kind":"remote","marks":"","span":36.0,"frame":636},{"id":"637","group":"637","kind":"remote","marks":"","span":68.5,"frame":637},{"id":"638","group":"638","kind":"remote","marks":"","span":36.0,"frame":638},{"id":"639","group":"639","kind":"remote","marks":"","span":48.0,"frame":639},{"id":"640","group":"640","kind":"remote","marks":"","span":65.0,"frame":640},{"id":"641","group":"641","kind":"remote","marks":"","span":36.0,"frame":641},{"id":"642","group":"642","kind":"remote","marks":"","span":68.5,"frame":642},{"id":"643","group":"643","kind":"remote","marks":"","span":36.0,"frame":643},{"id":"644","group":"644","kind":"remote","marks":"","span":36.0,"frame":644}],"freqs":[["机场通播 · ATIS",["126.800","127.075","131.450"]],["放行 · CLEARANCE",["121.550","121.825","122.200"]],["地面 · GROUND",["121.550","121.775","121.925","122.600","122.150","122.675","122.700","122.825"]],["塔台 · TOWER",["118.150","118.800","124.375","130.500"]],["进近 · APPROACH",["119.700","120.375","121.025","121.350","123.825","124.750","125.250","126.350","127.700"]]],"version":"0.10.4","radioVersion":"0.10.3","routes":[{"name":"01   T2 → 201","description":"国内出发，朝左进入北指廊。","steps":["T2 L4 · 22 号门","F 岛值机","国内安检","下至 L3","向左进入北指廊","201 登机口"],"fps":24,"end":15022,"walk_m":896.88,"markers":[[1,"出发"],[2900,"L4 → L3"],[13989,"L3 → L2"],[15022,"到达"]]},{"name":"02   T2 → 222","description":"国内出发，前行至中指廊。","steps":["T2 值机","国内安检","L3 中央商业庭","绕过庭院北侧","222 登机口"],"fps":24,"end":10625,"walk_m":625.88,"markers":[[1,"出发"],[2900,"L4 → L3"],[9508,"L3 → L2"],[10625,"到达"]]},{"name":"03   T2 → 233 / 234","description":"国内出发，右转进入南指廊，正对跨楼连廊。 结束段采用 233 号廊桥对接演示的最终姿态，走到样机前门。","steps":["T2 值机","国内安检","L3 向右","南指廊","233 / 234 登机口","233 号桥","客舱前门"],"fps":24,"end":11410,"walk_m":673.69,"markers":[[1,"出发"],[2900,"L4 → L3"],[10009,"L3 → L2"],[10801,"登机桥 233"],[11360,"客舱入口"],[11410,"到达"]]},{"name":"04   T2 → 46","description":"出发厅 → L1 远机位候车区，门位和室内线路按功能估计。按照片及现场平面约束的模型步行示例，使用分区会调整。","steps":["T2 L4","国内安检","L3 分流","下至 L1","46 号候车口"],"fps":24,"end":6733,"walk_m":391.56,"markers":[[1,"出发"],[2900,"L4 → L3"],[5370,"电梯到达 L1"],[6733,"到达"]]},{"name":"05   文化长廊 → 130","description":"由 T2 的 233 号登机口对面进入空侧连廊，平层到 T1 南指廊。","steps":["T2 L4 国内值机安检","T2 L3 南指廊","233 对面","三星堆文化长廊","T1 L3","130 登机口"],"fps":24,"end":17662,"walk_m":1059.07,"markers":[[1,"出发"],[2900,"L4 → L3"],[16579,"L3 → L2"],[17662,"到达"]]},{"name":"06   文化长廊 → 45","description":"连廊进入 T1 后上至 L4 的转换候机区。","steps":["T2 L4","L3 南指廊","233 对面","三星堆文化长廊","T1 L3 → L4","29–45 区域"],"fps":24,"end":19474,"walk_m":1173.85,"markers":[[1,"出发"],[2900,"L4 → L3"],[16685,"电梯到达 L4"],[19474,"到达"]]},{"name":"07   文化长廊 → 27","description":"出发厅 → L1 远机位候车区，门位和室内线路按功能估计。按照片及现场平面约束的模型步行示例，使用分区会调整。","steps":["T2 L4","233 对面","三星堆文化长廊","T1 L3 → L1","27 号候车口"],"fps":24,"end":18002,"walk_m":1083.42,"markers":[[1,"出发"],[2900,"L4 → L3"],[16685,"电梯到达 L1"],[18002,"到达"]]},{"name":"08   APM → 126","description":"由 T2 前往 B2 捷运站，在 T1 回到 L3 去中指廊国内侧。","steps":["T2 L4 值机安检","T2 L3","T2 B2 捷运","T1 B2","T1 L3","119–128 区域"],"fps":24,"end":15089,"walk_m":890.35,"markers":[[1,"出发"],[2900,"L4 → L3"],[4530,"电梯到达 B2"],[6291,"捷运到站 T1"],[7994,"电梯到达 L3"],[13962,"L3 → L2"],[15089,"到达"]]},{"name":"09   T1 → 101","description":"国际及地区出发，北指廊近机位例。","steps":["T1 L4 · 13 号门","B 岛","出境手续","安检","下至 L3","北指廊 101"],"fps":24,"end":14256,"walk_m":849.17,"markers":[[1,"出发"],[2973,"L4 → L3"],[13228,"L3 → L2"],[14256,"到达"]]},{"name":"10   T1 → 118","description":"国际及地区出发，前往中指廊。","steps":["T1 L4 B 岛","出境手续","安检","下至 L3","中指廊 118"],"fps":24,"end":7338,"walk_m":423.38,"markers":[[1,"出发"],[2973,"L4 → L3"],[6220,"L3 → L2"],[7338,"到达"]]},{"name":"11   国际到达 → A1","description":"国际入境，抵达 T1 L2 后经入境查验、行李厅、海关及 A1 前往交通中心。","steps":["114 廊桥","T1 L2","入境查验","行李提取","海关 · A1","GTC"],"fps":24,"end":15127,"walk_m":919.09,"markers":[[1,"出发"],[15127,"到达"]]},{"name":"12   国内到达 → B2 出口","description":"T2 国内到达，L2 行李厅后走 B2 出口。B2 出口与地下二层含义不同。","steps":["222 廊桥","T2 L2","行李提取","B2 出口","GTC"],"fps":24,"end":14459,"walk_m":879.44,"markers":[[1,"出发"],[14459,"到达"]]},{"name":"13   T1 国内到达 → T2","description":"T1 的国内到达旅客去 T2 提取行李。APM 站内升降位置示意。","steps":["130 廊桥","T1 L3","APM 至 T2","T2 L2 行李提取","B1 出口","GTC"],"fps":24,"end":16531,"walk_m":992.97,"markers":[[1,"出发"],[395,"L2 → L3"],[6116,"电梯到达 B2"],[7819,"捷运到站 T2"],[9580,"电梯到达 L2"],[16531,"到达"]]},{"name":"14   陆侧 T2 → GTC → T1","description":"非隔离区换楼示例，行李厅出口经交通中心到 T1 出发大厅。","steps":["T2 L2 迎客厅","GTC 公共区","T1 L2","扶梯上 L4","国际值机"],"fps":24,"end":11634,"walk_m":690.72,"markers":[[1,"出发"],[9111,"L2 → L4"],[11634,"到达"]]},{"name":"15   T2 → 地铁 18 号线","description":"GTC 连接廊到 L1 换乘大厅，经地铁闸机下到 B1 站台。","steps":["T2 到达层","GTC L2","L1 换乘大厅","地铁入口","B1 地铁站台"],"fps":24,"end":4594,"walk_m":255.49,"markers":[[1,"出发"],[2037,"L2 → L1"],[3934,"L1 → B1"],[4594,"到达"]]},{"name":"16   T1 → 地铁 19 号线","description":"从 T1 迎客厅一侧下至换乘大厅，客流向 19 号线站台示例。","steps":["T1 迎客厅","GTC L2","L1 换乘大厅","地铁入口","B1 地铁站台"],"fps":24,"end":4631,"walk_m":257.73,"markers":[[1,"出发"],[2072,"L2 → L1"],[3971,"L1 → B1"],[4631,"到达"]]},{"name":"17   T2 → 高铁天府机场站","description":"从 L1 东侧公共区前往国铁进站口。高铁进站和出站区分流，站台示意。","steps":["T2 迎客厅","GTC L2","L1 高铁入口","检票区","B2 高铁站台"],"fps":24,"end":7576,"walk_m":421.54,"markers":[[1,"出发"],[2037,"L2 → L1"],[6625,"L1 → B2"],[7576,"到达"]]},{"name":"18   高铁抵达 → J 岛","description":"从高铁站台另一端出站，沿 L1 前往 J 值机区。","steps":["B2 高铁站台","高铁出站","L1 交通中心","J 自助值机区"],"fps":24,"end":4734,"walk_m":260.78,"markers":[[1,"出发"],[1,"B2 → L1"],[4734,"到达"]]},{"name":"19   T1 → 20","description":"出发厅 → L1 远机位候车区，门位和室内线路按功能估计。按照片及现场平面约束的模型步行示例，使用分区会调整。","steps":["T1 值机","国际出发","商业中庭分流","下至候车区","20 号候车口"],"fps":24,"end":6971,"walk_m":405.54,"markers":[[1,"出发"],[2973,"L4 → L3"],[5499,"电梯到达 L1"],[6971,"到达"]]},{"name":"20   GTC → 酒店托运","description":"经二层南端连廊进酒店。四台自助设备按开业时公开报道复原，实际托运资格与开放情况以现场为准。","steps":["T1 侧到达连廊","GTC 二层","机场酒店入口","左侧托运区"],"fps":24,"end":3268,"walk_m":198.54,"markers":[[1,"出发"],[3268,"到达"]]},{"name":"21   GTC → 云享酒店","description":"从 T2 侧进酒店后右转至云享前台。大堂内部位置依据照片推测。","steps":["T2 侧到达连廊","GTC 二层","机场酒店入口","云享前台"],"fps":24,"end":3462,"walk_m":210.75,"markers":[[1,"出发"],[3462,"到达"]]}]};
+if(!book)return;
+const dialog=q('#lookup'),query=q('#lkQuery'),kind=q('#lkKind'),results=q('#lkChoices'),detail=q('#lkView');
+const types={bridge:'廊桥',remote:'远机位摆渡',freight:'货运',isolated:'隔离',engine_check:'试车',washing:'清洗',deicing:'除冰'};
+const opening=button(q('.bar'),'机场速查',()=>{
+ stage.querySelector('video')?.pause();
+ dialog.showModal();showRadio(false);showMatches(current);query.focus();query.select()
+});
+opening.id='standOpen';
+opening.innerHTML='<svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M12.5 12.5L18 18"/></svg>机场速查';
+q('.lk-sub').textContent='MSFS 2024　/　'+book.version+'　/　'+book.stands.length+' 个飞机位'+
+  (book.radioVersion && book.radioVersion!==book.version?'　/　通信读回 '+book.radioVersion:'');
+const el=(root,tag,text,cls)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(text!=null)node.textContent=text;root.appendChild(node);return node};
+let current='233';
+const shots={'143':['151'],'144':['151'],'219':['140','87'],'291':['152'],'262':['148'],'612':['153'],'233':['g2233','g4233','g6233','m4','m1','m3']};
+function display(row){
+ current=row.id;
+ [...results.children].forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.key===row.id)));
+ detail.replaceChildren();
+ const bar=el(detail,'div',null,'lk-bar'),title=el(bar,'div');
+ el(title,'small','在游戏里选择');el(title,'div',row.id).id='lkStand';
+ el(bar,'span',types[row.kind]).id='lkType';
+ const facts=el(detail,'dl');
+ for(const [label,value]of [['登机口分组', ['bridge','remote'].includes(row.kind)?row.group:'—'],['仅地面标记',row.marks?row.marks.replaceAll('/',' / '):'—'],['参考翼展',row.span+' 米']]){
+  el(facts,'dt',label);el(facts,'dd',value)
+ }
+ el(detail,'small','ZUTF_Apron.blend　/　白天和夜景帧号相同');
+ const frames=el(detail,'div',null,'lk-steps');
+ const labels=row.kind==='bridge'?['进位','修正','停止','越位']:['机位视角'];
+ labels.forEach((name,i)=>{const f=el(frames,'span',row.frame+i*2000);el(f,'small',name)});
+ const links=el(detail,'div',null,'lk-links');
+ for(const code of ['g'+row.frame,...(shots[row.id]||[])]){
+  for(let g=0;g<data.length;g++){
+   const n=data[g][1].findIndex(v=>v[0].split(':')[0]===code);
+   if(n===-1)continue;
+   const text=data[g][1][n][1].replace(/^[\dRL]+\s*·\s*/,'');
+   const label=code.startsWith('m')?'播放 '+text:code.startsWith('g')?'看'+text+'视角':text;
+   button(links,label,()=>{dialog.close();changeGroup(g,n);if(code.startsWith('m'))stage.querySelector('video').play().catch(()=>{})}).textContent=label+' ↗'
+  }
+ }
+}
+function showMatches(choose){
+ const key=query.value.normalize('NFKC').toUpperCase().replace(/\s/g,''),use=kind.value;
+ const subset=book.stands.filter(s=>!use||(use==='other'?!['bridge','remote','freight'].includes(s.kind):s.kind===use))
+ .filter(s=>!key||[s.id,s.group,s.marks].some(a=>a.includes(key)));
+ results.replaceChildren();results.scrollTop=0;
+ q('#lkCount').textContent=subset.length+' 个可选机位';
+ if(!subset.length){
+  detail.replaceChildren();el(detail,'p','没有匹配的机位。');
+  const reset=button(detail,'清除搜索条件',()=>{query.value='';kind.value='';showMatches('233');query.focus()});
+  reset.textContent='清除搜索条件';return
+ }
+ const selected=subset.find(s=>s.id===choose)||subset.find(s=>s.id===key)||subset.find(s=>s.marks.split('/').includes(key)&&key)||subset[0];
+ for(const row of subset){
+  const b=button(results,row.id+' '+types[row.kind],()=>display(row));b.dataset.key=row.id;
+  el(b,'span',row.id);el(b,'small',types[row.kind])
+ }
+ display(selected);
+ const active=results.querySelector('[aria-pressed=true]');
+ if(active)results.scrollTop=active.offsetTop-results.firstElementChild.offsetTop-Math.max(0,(results.clientHeight-active.offsetHeight)*.45)
+}
+const chooseRoute=q('#routeChoice'),travel=q('#routeInfo');
+const stamp=(frame,fps)=>{const t=Math.floor((frame-1)/fps);return pad(Math.floor(t/60))+':'+pad(t%60)};
+book.routes.forEach((route,i)=>{el(chooseRoute,'option',route.name.replace(/\s{2,}/,'　')).value=String(i)});
+chooseRoute.value='2';
+function routePanel(){
+ const route=book.routes[Number(chooseRoute.value)];
+ travel.replaceChildren();el(travel,'p',route.description);
+ const steps=el(travel,'ol');route.steps.forEach(x=>el(steps,'li',x));
+ const rows=el(travel,'div',null,'lk-times');
+ for(const [f,name] of route.markers){
+  const row=el(rows,'div');el(row,'b',f+' 帧');el(row,'span',name);el(row,'time',stamp(f,route.fps))
+ }
+ el(travel,'small','模型步行段约 '+Math.round(route.walk_m)+' 米　·　'+route.fps+' 帧 / 秒。时间为动画进度，已略去办理手续和等候。');
+ const key='r'+pad(Number(chooseRoute.value)+1)+'_';
+ const group=data.findIndex(g=>g[1].some(v=>v[0].startsWith(key)));
+ if(group>=0){
+  const links=el(travel,'div',null,'lk-links');links.style.marginTop='12px';
+  data[group][1].forEach(([id,title],index)=>{
+   if(id.startsWith(key))button(links,'看'+title,()=>{dialog.close();changeGroup(group,index)}).textContent=title+' ↗'
+  })
+ }
+ if(chooseRoute.value==='2'){
+  const links=el(travel,'div',null,'lk-links');links.style.marginTop='12px';
+  const g=data.findIndex(a=>a[1][0][0]==='w1');
+  if(g>=0)button(links,'看 03 号漫游',()=>{dialog.close();changeGroup(g)}).textContent='从 22 号门走到舱门 ↗'
+ }
+}
+chooseRoute.onchange=routePanel;
+q('#lkRouteTab').onclick=()=>{
+ q('#lkFind').hidden=q('#lkRadio').hidden=true;q('#lkWalk').hidden=false;
+ ['#lkStands','#lkFrequencies'].forEach(id=>q(id).setAttribute('aria-pressed','false'));
+ q('#lkRouteTab').setAttribute('aria-pressed','true');
+ q('#lkNote').textContent='在 ZUTF_Walkthrough.blend 右上角选择同名场景，再输入帧号查看。路线依据公开资料复建，仅供模拟体验。';
+ routePanel()
+};
+function showRadio(on){
+ q('#lkWalk').hidden=true;q('#lkRouteTab').setAttribute('aria-pressed','false');
+ q('#lkFind').hidden=on;q('#lkRadio').hidden=!on;
+ q('#lkStands').setAttribute('aria-pressed',String(!on));q('#lkFrequencies').setAttribute('aria-pressed',String(on));
+ q('#lkNote').textContent=on?'单位为 MHz。121.550 同时列在放行与地面。数据经模拟器设施读回核对，未实测通信，仅用于游戏。':'只供模拟飞行使用。翼展为建模参考值，地面标记不能单独选位。进位引导由机模和游戏状态共同决定。'
+}
+for(const [name,channels]of book.freqs){
+ const section=el(q('#lkRadio'),'section');el(section,'strong',name);
+ const numbers=el(section,'div');channels.forEach(freq=>el(numbers,freq==='121.550'?'em':'span',freq))
+}
+q('#lkClose').onclick=()=>dialog.close();q('#lkStands').onclick=()=>{showRadio(false);showMatches(current);query.focus()};
+q('#lkFrequencies').onclick=()=>showRadio(true);
+query.oninput=()=>showMatches();kind.onchange=()=>showMatches(current);
+query.onkeydown=e=>{if(['Enter','ArrowDown'].includes(e.key)&&results.children.length){e.preventDefault();results.querySelector('[aria-pressed=true]').focus()}};
+results.onkeydown=e=>{if(!['ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();const b=e.key==='ArrowDown'?e.target.nextElementSibling:e.target.previousElementSibling;if(b){b.focus();b.click()}};
+dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}};
+})();
+</script>
+
+</html>

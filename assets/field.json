@@ -1,0 +1,20 @@
+{
+  "scope": "ZUTF / TFU. Simulator data only. Navigraph Charts airport Info, Runways and Comms checked 2026-12-13 (local).",
+  "elevation_m": 442.5,
+  "variation_w": 2.0,
+  "runways": {"01/19":[4000,60],"02/20":[3200,45],"11":[3800,45]},
+  "visual_profile_source": "AIP archive ZUTF AD 2.12 through 2.15. MSFS lighting families approximate PALS I and III. End elevations remain the chart-based values.",
+  "visual_profiles": {
+    "01/19": {"profile_m":[439.22,440.02,439.22],"arrival_ends":[["01","ALSF2",480,505],["19","ALSF1",401,533]]},
+    "02/20": {"profile_m":[441.35,442.47,441.66],"arrival_ends":[["02","ALSF2",445,400],["20","ALSF1",450,450]]},
+    "11": {"profile_m":[437.08,436.13,437.08],"arrival_ends":[]}
+  },
+  "communication_mhz": {
+    "ATIS": ["126.800", "127.075", "131.450"],
+    "APPROACH": ["119.700", "120.375", "121.025", "121.350", "123.825", "124.750", "125.250", "126.350", "127.700"],
+    "CLEARANCE": ["121.550", "121.825", "122.200"],
+    "GROUND": ["121.550", "121.775", "121.925", "122.600"],
+    "APRON": ["122.150", "122.675", "122.700", "122.825"],
+    "TOWER": ["118.150", "118.800", "124.375", "130.500"]
+  }
+}

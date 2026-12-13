@@ -1,0 +1,111 @@
+{
+  "active": "03   T2 → 233 / 234",
+  "positions": 38389,
+  "routes": {
+    "01   T2 → 201": {
+      "frames": 15022,
+      "samples": 2524,
+      "cuts": 0
+    },
+    "02   T2 → 222": {
+      "frames": 10625,
+      "samples": 1787,
+      "cuts": 0
+    },
+    "03   T2 → 233 / 234": {
+      "frames": 11410,
+      "samples": 1921,
+      "cuts": 0
+    },
+    "04   T2 → 46": {
+      "frames": 6733,
+      "samples": 1137,
+      "cuts": 1
+    },
+    "05   文化长廊 → 130": {
+      "frames": 17662,
+      "samples": 2962,
+      "cuts": 0
+    },
+    "06   文化长廊 → 45": {
+      "frames": 19474,
+      "samples": 3265,
+      "cuts": 1
+    },
+    "07   文化长廊 → 27": {
+      "frames": 18002,
+      "samples": 3020,
+      "cuts": 1
+    },
+    "08   APM → 126": {
+      "frames": 15089,
+      "samples": 2540,
+      "cuts": 3
+    },
+    "09   T1 → 101": {
+      "frames": 14256,
+      "samples": 2397,
+      "cuts": 0
+    },
+    "10   T1 → 118": {
+      "frames": 7338,
+      "samples": 1238,
+      "cuts": 0
+    },
+    "11   国际到达 → A1": {
+      "frames": 15127,
+      "samples": 2535,
+      "cuts": 0
+    },
+    "12   国内到达 → B2 出口": {
+      "frames": 14459,
+      "samples": 2424,
+      "cuts": 0
+    },
+    "13   T1 国内到达 → T2": {
+      "frames": 16531,
+      "samples": 2773,
+      "cuts": 3
+    },
+    "14   陆侧 T2 → GTC → T1": {
+      "frames": 11634,
+      "samples": 1947,
+      "cuts": 0
+    },
+    "15   T2 → 地铁 18 号线": {
+      "frames": 4594,
+      "samples": 772,
+      "cuts": 0
+    },
+    "16   T1 → 地铁 19 号线": {
+      "frames": 4631,
+      "samples": 778,
+      "cuts": 0
+    },
+    "17   T2 → 高铁天府机场站": {
+      "frames": 7576,
+      "samples": 1270,
+      "cuts": 0
+    },
+    "18   高铁抵达 → J 岛": {
+      "frames": 4734,
+      "samples": 793,
+      "cuts": 0
+    },
+    "19   T1 → 20": {
+      "frames": 6971,
+      "samples": 1177,
+      "cuts": 1
+    },
+    "20   GTC → 酒店托运": {
+      "frames": 3268,
+      "samples": 548,
+      "cuts": 0
+    },
+    "21   GTC → 云享酒店": {
+      "frames": 3462,
+      "samples": 581,
+      "cuts": 0
+    }
+  }
+}

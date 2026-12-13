@@ -1,0 +1,11 @@
+{
+  "scope": "Straight final lead-in, illustrative left-seat eye offsets from two fictional airframes. Source glTF LOD0, XML placements, retracted bridges, level apron. Center and four corners at 40 / 18 / 5 / 0 m. Excludes other aircraft, service traffic, terrain, windshield and HUD.",
+  "stands": 83,
+  "aircraftCases": 124,
+  "instances": 260,
+  "triangles": 8714113,
+  "sightLines": 2480,
+  "blocked": 0,
+  "hiddenCenters": 0,
+  "details": []
+}

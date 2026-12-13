@@ -1,0 +1,352 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModelInfo version="1.1" guid="{E74BBDEE-E816-55EE-B21E-31D3BFE0D7A2}">
+  <LODS>
+    <LOD minSize="2.0" ModelFile="TFU_StandDisplay_LOD00.gltf" />
+    <LOD minSize="0" ModelFile="TFU_StandDisplay_LOD01.gltf" />
+  </LODS>
+  <Behaviors>
+    <Component ID="TFU_Beacon" Node="Beacon">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_LAMP, Number) 0 &gt; and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Stop" Node="Stop">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 3 == and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Over" Node="Over">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 4 == and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit0_1" Node="Digit0_1">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 / flr 1 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit0_2" Node="Digit0_2">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 / flr 2 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit0_3" Node="Digit0_3">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 / flr 3 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit0_4" Node="Digit0_4">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 / flr 4 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit0_5" Node="Digit0_5">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 / flr 5 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit0_6" Node="Digit0_6">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 / flr 6 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit0_7" Node="Digit0_7">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 / flr 7 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit0_8" Node="Digit0_8">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 / flr 8 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit0_9" Node="Digit0_9">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 / flr 9 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit1_0" Node="Digit1_0">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 % 0 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit1_1" Node="Digit1_1">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 % 1 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit1_2" Node="Digit1_2">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 % 2 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit1_3" Node="Digit1_3">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 % 3 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit1_4" Node="Digit1_4">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 % 4 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit1_5" Node="Digit1_5">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 % 5 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit1_6" Node="Digit1_6">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 % 6 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit1_7" Node="Digit1_7">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 % 7 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit1_8" Node="Digit1_8">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 % 8 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit1_9" Node="Digit1_9">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_M, Number) 10 % 9 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit2_0" Node="Digit2_0">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_T, Number) 0 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit2_1" Node="Digit2_1">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_T, Number) 1 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit2_2" Node="Digit2_2">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_T, Number) 2 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit2_3" Node="Digit2_3">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_T, Number) 3 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit2_4" Node="Digit2_4">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_T, Number) 4 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit2_5" Node="Digit2_5">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_T, Number) 5 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit2_6" Node="Digit2_6">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_T, Number) 6 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit2_7" Node="Digit2_7">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_T, Number) 7 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit2_8" Node="Digit2_8">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_T, Number) 8 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Digit2_9" Node="Digit2_9">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_T, Number) 9 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Measure" Node="Measure">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Arrow0" Node="Arrow0">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_STEER, Number) -1 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Arrow1" Node="Arrow1">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_STEER, Number) 0 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Arrow2" Node="Arrow2">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_STEER, Number) 1 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range0" Node="Range0">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 0 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range1" Node="Range1">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 1 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range2" Node="Range2">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 2 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range3" Node="Range3">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 3 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range4" Node="Range4">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 4 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range5" Node="Range5">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 5 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range6" Node="Range6">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 6 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range7" Node="Range7">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 7 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range8" Node="Range8">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 8 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range9" Node="Range9">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 9 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range10" Node="Range10">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 10 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range11" Node="Range11">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 11 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="TFU_Range12" Node="Range12">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:TFU_DGS_ID, Number) 2510 == (L:TFU_DGS_STATE, Number) 0 &gt; (L:TFU_DGS_STATE, Number) 3 &lt; and (L:TFU_DGS_BARS, Number) 12 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+  </Behaviors>
+</ModelInfo>

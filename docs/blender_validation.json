@@ -1,0 +1,297 @@
+{
+  "master": "ZUTF_Tianfu.blend",
+  "bytes": 248267234,
+  "blender": "5.2.1 LTS",
+  "scale": 1.0,
+  "triangles": 9844909,
+  "vertices": 7262728,
+  "materials": 171,
+  "meshes": 1086,
+  "lights": 703,
+  "routes": 240,
+  "embeddedNotes": [
+    "使用说明.md",
+    "查看单条路线.py",
+    "现场对照记录.md",
+    "资料与精度.md",
+    "镜头索引.md"
+  ],
+  "packedImages": {
+    "asphalt.png": [
+      1254,
+      1254
+    ],
+    "basin.png": [
+      1254,
+      1254
+    ],
+    "bridgeads.png": [
+      1536,
+      1024
+    ],
+    "canopy.png": [
+      1254,
+      1254
+    ],
+    "cityscreen.png": [
+      2172,
+      724
+    ],
+    "cover.png": [
+      1254,
+      1254
+    ],
+    "fragrance.png": [
+      1774,
+      887
+    ],
+    "granite.png": [
+      1254,
+      1254
+    ],
+    "guestroom.png": [
+      1254,
+      1254
+    ],
+    "late_sky.png": [
+      2172,
+      724
+    ],
+    "lightbox.png": [
+      1774,
+      887
+    ],
+    "panda.png": [
+      1983,
+      793
+    ],
+    "pavement.png": [
+      1254,
+      1254
+    ],
+    "roof.png": [
+      1254,
+      1254
+    ],
+    "sedum.png": [
+      1254,
+      1254
+    ],
+    "shu.png": [
+      2172,
+      724
+    ],
+    "signs0.png": [
+      4096,
+      4096
+    ],
+    "signs1.png": [
+      4096,
+      4096
+    ],
+    "signs2.png": [
+      4096,
+      4096
+    ],
+    "signs3.png": [
+      4096,
+      4096
+    ],
+    "signs4.png": [
+      4096,
+      4096
+    ],
+    "signs5.png": [
+      4096,
+      4096
+    ],
+    "signs6.png": [
+      4096,
+      4096
+    ],
+    "silkroad.png": [
+      1774,
+      887
+    ],
+    "sky.png": [
+      1536,
+      1024
+    ],
+    "taxi_panda.png": [
+      1254,
+      1254
+    ],
+    "turf.png": [
+      1254,
+      1254
+    ],
+    "tyres.png": [
+      1254,
+      1254
+    ]
+  },
+  "unpacked": [],
+  "cameras": {
+    "1": "01   双楼总览  |  South aerial",
+    "2": "02   东南鸟瞰  |  Apron",
+    "3": "03   屋面正投影  |  Roof plan",
+    "4": "04   T2 屋面  |  East wing",
+    "5": "05   车道边  |  T2 door 21",
+    "6": "06   空侧  |  Boarding bridges",
+    "7": "07   T2 值机  |  Domestic hall",
+    "8": "08   T1 值机  |  International hall",
+    "9": "09   F 岛  |  Self check-in",
+    "10": "10   233 登机口  |  South concourse",
+    "11": "11   行李提取  |  T2 arrivals",
+    "12": "12   三星堆文化长廊  |  Airside link",
+    "13": "13   中央商业庭  |  Atrium",
+    "14": "14   APM  |  T2 platform",
+    "15": "15   APM  |  T1 platform",
+    "16": "16   青城山意境  |  T2 garden",
+    "17": "17   南侧全貌  |  South perspective",
+    "18": "18   交通中心  |  North approach",
+    "19": "19   蜀锦双翼  |  Crowns",
+    "20": "20   T1 指廊  |  Southwest pier",
+    "21": "21   蓝调全景  |  Dusk",
+    "22": "22   夜色双翼  |  Blue hour",
+    "23": "23   灯下连廊  |  Hotel and link",
+    "24": "24   T2 夜景  |  Departures",
+    "25": "25   双桥  |  T2 south pier",
+    "26": "26   廊桥内  |  Departures ramp",
+    "27": "27   西侧近景  |  T1 apron",
+    "28": "28   机坪灯光  |  T2 boarding bridge",
+    "29": "29   成都灯箱  |  Check-in displays",
+    "30": "30   机位衔接  |  T2 south apron",
+    "31": "31   机坪近景  |  T2 gates",
+    "32": "32   全场布局  |  Field",
+    "33": "33   航站区与机坪  |  Infield",
+    "34": "34   西侧跑道  |  01",
+    "35": "35   太阳神鸟塔台  |  South tower",
+    "36": "36   塔冠回望  |  From tower one",
+    "37": "37   古蜀文明  |  Gallery",
+    "38": "38   双向步道  |  Walkway",
+    "39": "39   北侧迎宾轴  |  Arrival garden",
+    "40": "40   临湖侧  |  Pond and PRT",
+    "41": "41   两楼与酒店  |  GTC north",
+    "42": "42   141 至 145 号桥  |  South control tower",
+    "43": "43   桥头灯箱  |  Gate 145",
+    "44": "44   T2 停机线  |  Stand 233",
+    "45": "45   桥下勤务道  |  GSE lane",
+    "46": "46   机坪摆渡车  |  Airside shuttle",
+    "47": "47   充电区  |  Electric fleet",
+    "48": "48   行李牵引车  |  Baggage train",
+    "49": "49   桥头作业位  |  Service stands",
+    "50": "50   引入线  |  Stand lead-in",
+    "51": "51   复合机位  |  Paired markings",
+    "52": "52   成对机位灯箱  |  233 and 233R",
+    "53": "53   分开的 108L 与 108R  |  Twin stands",
+    "54": "54   T2 北端  |  North apron",
+    "55": "55   泊位引导  |  233 approach",
+    "56": "56   驾驶舱高度  |  From the flight deck",
+    "57": "57   停止提示  |  Stand 145",
+    "58": "58   入位夜景  |  Follow-in at dusk",
+    "59": "59   绿廊  |  GTC and planted decks",
+    "60": "60   天光  |  Railway lantern",
+    "61": "61   花径  |  Terrace garden",
+    "62": "62   换乘大厅  |  GTC mezzanine",
+    "63": "63   地铁换乘  |  Metro concourse",
+    "64": "64   自助值机  |  GTC K island",
+    "65": "65   地铁站台  |  Line 18",
+    "66": "66   空铁换乘  |  Railway foyer",
+    "67": "67   国际商业庭  |  T1 gallery",
+    "68": "68   成都留影  |  Cube installation",
+    "69": "69   分流标志  |  International gates",
+    "70": "70   天光之下  |  Duty-free",
+    "71": "71   免税店  |  Boutique",
+    "72": "72   西北货运区  |  B25 apron",
+    "73": "73   货运机位  |  Freight bays",
+    "74": "74   远机坪  |  Remote stands",
+    "75": "75   货运区  |  Freight dock",
+    "76": "76   装卸平台  |  Loading docks",
+    "77": "77   夜班  |  Night cargo",
+    "78": "78   货运区全景  |  Logistics campus",
+    "79": "79   天府之眼  |  Sky lounge",
+    "80": "80   内庭夜景  |  Joyhub courtyard",
+    "81": "81   环形酒店  |  Ring after dark",
+    "82": "82   酒店南向  |  Hotel approach",
+    "83": "83   客房外檐  |  Guest room bays",
+    "84": "84   水院  |  Garden lights",
+    "85": "85   酒店大堂  |  Hotel lobby",
+    "86": "86   酒店托运  |  Hotel bag drop",
+    "87": "87   廊桥侧面  |  Bridge No. 219",
+    "88": "88   桥载空调  |  Preconditioned air",
+    "89": "89   机坪夜景  |  Boarding after dark",
+    "90": "90   玻璃桥身  |  Jetway cladding",
+    "91": "91   01 号跑道  |  Short final",
+    "92": "92   01 号跑道夜景  |  Runway lights",
+    "93": "93   跑道与航站区  |  Airfield lights",
+    "94": "94   风向袋  |  Wind sleeve",
+    "95": "95   入口标志  |  Threshold",
+    "96": "96   东侧跑道  |  Night arrival",
+    "97": "97   远机位候车口  |  Bus gate",
+    "98": "98   首层候车厅  |  Bus hall",
+    "99": "99   登机口核验台  |  Desk",
+    "100": "100   末班摆渡车  |  Night transfer",
+    "101": "101   车道侧门厅  |  Drop-off",
+    "102": "102   22 号门  |  Door 22",
+    "103": "103   值机导向  |  Directory",
+    "104": "104   晚间落客  |  Blue hour",
+    "105": "105   T1 国际出发  |  Terminal 1",
+    "106": "106   双楼 · 南侧对照  |  South court",
+    "107": "107   双楼 · 南侧夜景  |  South at dusk",
+    "108": "108   银色天窗与双翼  |  West crown",
+    "109": "109   西侧全景  |  West overview",
+    "110": "110   西侧夜景  |  West at dusk",
+    "111": "111   交通中心与站前  |  Forecourt",
+    "112": "112   出发层巡游车  |  Cab lane",
+    "113": "113   入夜的落客层  |  Drop-off at dusk",
+    "114": "114   天府车道  |  Kerbside canopy",
+    "115": "115   十四号转盘  |  Claim 14",
+    "116": "116   行李提取带  |  Claim hall",
+    "117": "117   行李查询  |  Luggage enquiries",
+    "118": "118   入境提取  |  T1 arrivals",
+    "119": "119   成都欢迎您  |  Welcome to Chengdu",
+    "120": "120   行李厅一角  |  Arrivals detail",
+    "121": "121   F、G 岛中央  |  Departure axis",
+    "122": "122   值机大厅  |  Check-in islands",
+    "123": "123   问讯处  |  Concierge",
+    "124": "124   G 岛与采光带  |  Timber and light",
+    "125": "125   摆渡车内  |  Apron bus",
+    "126": "126   站台接驳  |  Curb boarding",
+    "127": "127   候车区外  |  Gate 48",
+    "128": "128   庭院与分水脊  |  Central roof",
+    "129": "129   中庭采光  |  Rooflight",
+    "130": "130   檐口与天沟  |  Fascia",
+    "131": "131   T2 机坪侧  |  East aerial",
+    "132": "132   双楼余晖  |  Golden hour",
+    "133": "133   银翼灯带  |  East roof lights",
+    "134": "134   立边与采光带  |  North clerestory",
+    "135": "135   262 号机位  |  Remote stand 262",
+    "136": "136   南机坪勤务道路  |  Apron road",
+    "137": "137   远机坪蓝调  |  Remote apron at dusk",
+    "138": "138   桥下漆线  |  Bridge marking",
+    "139": "139   机坪旅客视角  |  Baggage and fleet",
+    "140": "140   219 号廊桥  |  Stand and gallery",
+    "141": "141   地面勤务  |  Service road",
+    "142": "142   南机坪  |  Ground transfer",
+    "143": "143   机坪灯带  |  Apron lights",
+    "144": "144   双翼流光  |  Southern lights",
+    "145": "145   酒店北侧  |  Crescent after dark",
+    "146": "146   东向灯带  |  North forecourt",
+    "147": "147   机坪晨光  |  East dawn",
+    "148": "148   远机位接机  |  Boarding at 262",
+    "149": "149   远机位夜航  |  South side at dusk",
+    "150": "150   南区接驳  |  Aircraft and apron",
+    "151": "151   143 号桥与塔台  |  South pier",
+    "152": "152   T2 北场  |  North apron",
+    "153": "153   东机坪  |  Eastern remote stands",
+    "154": "154   国内出发  |  Domestic departures",
+    "155": "155   蜀地风光  |  Illuminated landscapes",
+    "156": "156   天府巷  |  International departures",
+    "157": "157   岛后回望  |  Looking back from departures",
+    "158": "158   灯箱之间  |  Under the balcony",
+    "159": "159   熊猫书屋  |  Bookshop",
+    "160": "160   去南指廊  |  South pier junction",
+    "161": "161   中央厅商店  |  Gallery"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "test": "MSFS airport WASM in a local host with synthetic aircraft positions",
+  "moduleSHA256": "4e395dc7a48bf11d886bcdc245e63e117724dbd880e82f85b4d65ff25c46a184",
+  "imports": [
+    "env.fsVarsAVarGet:function",
+    "env.fsVarsGetAVarId:function",
+    "env.fsVarsGetUnitId:function",
+    "env.fsVarsLVarSet:function",
+    "env.fsVarsRegisterLVar:function",
+    "wasi_snapshot_preview1.commit_pages:function"
+  ],
+  "gates": 83,
+  "checks": 664,
+  "errors": []
+}

@@ -1,0 +1,15 @@
+{
+  "scope": "Approximate ground footprints for the scenery. No aircraft-specific clearance claim.",
+  "masts": 140,
+  "atGates": 70,
+  "remote": 70,
+  "displays": 83,
+  "equipmentAreas": 70,
+  "supportCheck": {
+    "columns": 199,
+    "laneSegments": 1342,
+    "leastLateralMarginM": 0.422,
+    "conflicts": []
+  },
+  "crossings": []
+}

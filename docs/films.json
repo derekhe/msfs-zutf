@@ -1,0 +1,37 @@
+{
+  "233_Jetway.mp4": {
+    "frames": 241,
+    "frameRate": 24,
+    "duration": 10.042,
+    "bytes": 19565002,
+    "sha256": "ec47674766d7a61259b45ada0f1d8aefeb87a5f957744a7d49c745a4f2aea52d"
+  },
+  "233_Boarding.mp4": {
+    "frames": 150,
+    "frameRate": 24,
+    "duration": 6.25,
+    "bytes": 4971956,
+    "sha256": "a3e103048c290745503c17dd79d9776d7267158a3efc367b8ff656e1b0b4a6f2"
+  },
+  "ZUTF_Overflight.mp4": {
+    "frames": 174,
+    "frameRate": 24,
+    "duration": 7.25,
+    "bytes": 8141423,
+    "sha256": "fb2f7bba9a85582273d26f9c58ff2ed1e9f60716af438db3f4823489999c4edf"
+  },
+  "233_Docking.mp4": {
+    "frames": 120,
+    "frameRate": 24,
+    "duration": 5.0,
+    "bytes": 5077189,
+    "sha256": "a1a2da0053e9d31f28a4f637a2429a36880211047cb978c8e7498489e0509aed"
+  },
+  "ZUTF_Tianfu.mp4": {
+    "frames": 685,
+    "frameRate": 24,
+    "duration": 28.542,
+    "bytes": 46445728,
+    "sha256": "bf800f0cf30dcd4cfdab0842d73d45c9cab3936d349d8086275d9bde8ee6a317"
+  }
+}

@@ -1,0 +1,194 @@
+<style>
+#standOpen{display:flex;align-items:center;gap:8px;padding:6px 12px;font-size:13px;border:1px solid #637077;color:var(--ink);border-radius:5px;white-space:nowrap}
+#standOpen svg{width:15px;height:15px;color:var(--gold)}
+#standOpen:hover,#lookup button:hover,#lookup button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+#lookup{position:fixed;inset:0;margin:auto;width:min(825px,94vw);max-width:none;max-height:94dvh;overflow:auto;padding:0;color:var(--ink);border:1px solid #52616f;background:#111c27;border-radius:11px;box-shadow:0 25px 105px #0009}
+#lookup::backdrop{background:#04090ec9}
+#lookup [hidden]{display:none!important}
+.lk-top,.lk-bar,.lk-wrap,.lk-controls,.lk-results button,.lk-links,.lk-tabs,.lk-steps{display:flex;align-items:center}
+.lk-top,.lk-bar{justify-content:space-between;gap:14px}
+.lk-top{padding:20px 24px 15px}
+#lkTitle{font-size:18px;line-height:1.5;font-weight:550}
+.lk-sub,#lookup small,#lkType{font-size:12px;color:#acbfcd;line-height:1.6}
+.lk-tabs{border-bottom:1px solid var(--line);padding:0 24px;gap:28px}
+.lk-tabs button{border-bottom:2px solid transparent;padding:8px 0;color:#c4cdd1;font-size:14px}
+#lkClose{width:35px;height:35px;font:lighter 26px/1 'Segoe UI',sans-serif;color:var(--dim)}
+.lk-controls{gap:10px;padding:18px 24px 14px}
+#lookup input,#lookup select{padding:10px 13px;background:#0b141d;color:var(--ink);font:inherit;font-size:14px;border:1px solid #435363;border-radius:5px;min-width:0}
+#lookup input{flex:1}#lookup select{max-width:45%}
+.lk-wrap{align-items:stretch;padding:0 24px 20px;gap:26px}
+.lk-results{width:34%;border:1px solid var(--line);border-radius:6px;overflow:hidden;flex:none;align-self:flex-start}
+.lk-results>small{display:block;padding:8px 13px;background:#1a2937}
+#lkChoices{max-height:min(37vh,315px);overflow:auto;scrollbar-width:thin;scrollbar-color:#576a7c transparent}
+.lk-results button{width:100%;justify-content:space-between;border-left:3px solid transparent;border-top:1px solid #243442;padding:9px 13px;font:600 16px/1.4 'Segoe UI',sans-serif}
+.lk-results button:hover,.lk-results button[aria-pressed=true]{background:#243341}
+#lkView{flex:1;min-width:0;padding:8px 4px 0}
+#lkStand{font:600 40px/1.2 'Segoe UI',sans-serif;color:var(--gold);letter-spacing:1px}
+#lkType{font-size:15px;display:block}
+#lkView dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;padding:13px 0;border-block:1px solid var(--line);font-size:14px;margin:14px 0}
+#lkView dt{color:#a8bbc9}#lkView dd{margin:0;font-variant-numeric:tabular-nums}
+.lk-steps{align-items:stretch;gap:18px;flex-wrap:wrap;margin:8px 0 14px;font-variant-numeric:tabular-nums}
+.lk-steps span{font:600 18px/1.6 'Segoe UI',sans-serif}
+.lk-steps small{display:block;font-weight:400}
+.lk-links{gap:14px;flex-wrap:wrap}
+.lk-links button{font-size:13px;color:var(--gold);border-bottom:1px solid #957b4e;padding:3px 0}
+#lkRadio{padding:6px 24px 18px}
+#lkRadio section{display:grid;grid-template-columns:156px 1fr;align-items:baseline;padding:16px 0;column-gap:15px}
+#lkRadio section+section{border-top:1px solid var(--line)}
+#lkRadio strong{font-size:13px;color:#b4c8d7;font-weight:500}
+#lkRadio div{display:flex;gap:8px 16px;flex-wrap:wrap;font:500 16px/1.55 Consolas,monospace}
+#lkRadio em{font-style:normal;color:var(--gold)}
+#lkNote{display:block;padding:12px 24px;background:#0c161f}
+@media(max-width:1120px){.bar{width:100%}#standOpen{margin-left:auto}}
+@media(max-width:660px){#standOpen{padding:6px 8px;font-size:12px;gap:4px}.lk-top{padding:15px 14px 9px}.lk-controls{padding:12px 14px}.lk-tabs{padding:0 14px}.lk-wrap{gap:14px;flex-direction:column;padding:0 14px 15px}
+.lk-results{width:100%}.lk-results>small{padding:6px 10px}#lkChoices{max-height:min(22vh,146px);display:grid;grid-template-columns:repeat(2,1fr);align-content:start}#lkChoices button{padding:8px 9px;font-size:15px}
+#lkStand{font-size:32px}#lkView{padding:0}#lkView dl{margin:9px 0;gap:5px 18px;padding:9px 0;font-size:13px}.lk-steps{margin:4px 0 7px;gap:16px}
+#lkRadio{padding:4px 14px 16px}#lkRadio section{grid-template-columns:1fr;gap:6px;padding:11px 0}#lkRadio div{gap:4px 12px;font-size:15px}#lkNote{padding:10px 14px}}
+@media(max-width:410px){#standOpen svg{display:none}.bar h1{font-size:13px;letter-spacing:0}.bar .brand{font-size:16px;letter-spacing:1px}.bar{gap:7px}}
+#lkWalk{padding:18px 24px 20px}
+#lookup #routeChoice{max-width:100%;width:100%;font-weight:550}
+#routeInfo{padding-top:15px}
+#routeInfo>p{line-height:1.8;font-size:14px;color:#d3dce4}
+#routeInfo ol{display:flex;flex-wrap:wrap;gap:8px 0;padding:12px 0 17px;list-style:none;font-size:14px;color:var(--gold);margin:0}
+#routeInfo li+li:before{content:'›';margin:0 10px;color:#8a9db0}
+#routeInfo .lk-times{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;padding-bottom:14px}
+.lk-times div{display:flex;align-items:center;gap:15px;border-top:1px solid var(--line);padding:8px 0;font-size:13px}
+.lk-times b{font-weight:400;width:54px;color:var(--gold);font-variant-numeric:tabular-nums}
+.lk-times time{margin-left:auto;color:#adbfcc;font:12px/1.5 Consolas,monospace}
+@media(max-width:660px){#routeInfo .lk-times{grid-template-columns:1fr}.lk-times div{padding:6px 0}#lkWalk{padding:14px}}
+</style>
+<dialog id="lookup" aria-labelledby="lkTitle">
+ <div class="lk-top"><div><h2 id="lkTitle">ZUTF　模拟器速查</h2><div class="lk-sub"></div></div><button type="button" id="lkClose" aria-label="关闭速查">×</button></div>
+ <div class="lk-tabs"><button type="button" id="lkStands" aria-pressed="true">查机位</button><button type="button" id="lkRouteTab" aria-pressed="false">旅客路线</button><button type="button" id="lkFrequencies" aria-pressed="false">通信频率</button></div>
+ <section id="lkFind">
+  <div class="lk-controls">
+   <input type="search" id="lkQuery" autocomplete="off" aria-label="按机位或登机口查找" placeholder="机位或登机口，如 233L" spellcheck="false">
+   <select id="lkKind" aria-label="机位用途"><option value="">全部用途</option><option value="bridge">廊桥</option><option value="remote">远机位摆渡</option><option value="freight">货运</option><option value="other">其他位置</option></select>
+  </div>
+  <div class="lk-wrap"><div class="lk-results">
+    <small id="lkCount" aria-live="polite"></small><div id="lkChoices" aria-label="可选机位"></div>
+   </div><div id="lkView" aria-live="polite"></div></div>
+ </section>
+ <section id="lkWalk" hidden>
+  <select id="routeChoice" aria-label="选择漫游场景"></select>
+  <div id="routeInfo" aria-live="polite"></div>
+ </section>
+ <section id="lkRadio" hidden></section>
+ <small id="lkNote">只供模拟飞行使用。翼展为建模参考值，地面标记不能单独选位。进位引导由机模和游戏状态共同决定。</small>
+</dialog>
+<script>
+(()=>{
+const book=/*LOOKUP*/null;
+if(!book)return;
+const dialog=q('#lookup'),query=q('#lkQuery'),kind=q('#lkKind'),results=q('#lkChoices'),detail=q('#lkView');
+const types={bridge:'廊桥',remote:'远机位摆渡',freight:'货运',isolated:'隔离',engine_check:'试车',washing:'清洗',deicing:'除冰'};
+const opening=button(q('.bar'),'机场速查',()=>{
+ stage.querySelector('video')?.pause();
+ dialog.showModal();showRadio(false);showMatches(current);query.focus();query.select()
+});
+opening.id='standOpen';
+opening.innerHTML='<svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M12.5 12.5L18 18"/></svg>机场速查';
+q('.lk-sub').textContent='MSFS 2024　/　'+book.version+'　/　'+book.stands.length+' 个飞机位'+
+  (book.radioVersion && book.radioVersion!==book.version?'　/　通信读回 '+book.radioVersion:'');
+const el=(root,tag,text,cls)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(text!=null)node.textContent=text;root.appendChild(node);return node};
+let current='233';
+const shots={'143':['151'],'144':['151'],'219':['140','87'],'291':['152'],'262':['148'],'612':['153'],'233':['g2233','g4233','g6233','m4','m1','m3']};
+function display(row){
+ current=row.id;
+ [...results.children].forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.key===row.id)));
+ detail.replaceChildren();
+ const bar=el(detail,'div',null,'lk-bar'),title=el(bar,'div');
+ el(title,'small','在游戏里选择');el(title,'div',row.id).id='lkStand';
+ el(bar,'span',types[row.kind]).id='lkType';
+ const facts=el(detail,'dl');
+ for(const [label,value]of [['登机口分组', ['bridge','remote'].includes(row.kind)?row.group:'—'],['仅地面标记',row.marks?row.marks.replaceAll('/',' / '):'—'],['参考翼展',row.span+' 米']]){
+  el(facts,'dt',label);el(facts,'dd',value)
+ }
+ el(detail,'small','ZUTF_Apron.blend　/　白天和夜景帧号相同');
+ const frames=el(detail,'div',null,'lk-steps');
+ const labels=row.kind==='bridge'?['进位','修正','停止','越位']:['机位视角'];
+ labels.forEach((name,i)=>{const f=el(frames,'span',row.frame+i*2000);el(f,'small',name)});
+ const links=el(detail,'div',null,'lk-links');
+ for(const code of ['g'+row.frame,...(shots[row.id]||[])]){
+  for(let g=0;g<data.length;g++){
+   const n=data[g][1].findIndex(v=>v[0].split(':')[0]===code);
+   if(n===-1)continue;
+   const text=data[g][1][n][1].replace(/^[\dRL]+\s*·\s*/,'');
+   const label=code.startsWith('m')?'播放 '+text:code.startsWith('g')?'看'+text+'视角':text;
+   button(links,label,()=>{dialog.close();changeGroup(g,n);if(code.startsWith('m'))stage.querySelector('video').play().catch(()=>{})}).textContent=label+' ↗'
+  }
+ }
+}
+function showMatches(choose){
+ const key=query.value.normalize('NFKC').toUpperCase().replace(/\s/g,''),use=kind.value;
+ const subset=book.stands.filter(s=>!use||(use==='other'?!['bridge','remote','freight'].includes(s.kind):s.kind===use))
+ .filter(s=>!key||[s.id,s.group,s.marks].some(a=>a.includes(key)));
+ results.replaceChildren();results.scrollTop=0;
+ q('#lkCount').textContent=subset.length+' 个可选机位';
+ if(!subset.length){
+  detail.replaceChildren();el(detail,'p','没有匹配的机位。');
+  const reset=button(detail,'清除搜索条件',()=>{query.value='';kind.value='';showMatches('233');query.focus()});
+  reset.textContent='清除搜索条件';return
+ }
+ const selected=subset.find(s=>s.id===choose)||subset.find(s=>s.id===key)||subset.find(s=>s.marks.split('/').includes(key)&&key)||subset[0];
+ for(const row of subset){
+  const b=button(results,row.id+' '+types[row.kind],()=>display(row));b.dataset.key=row.id;
+  el(b,'span',row.id);el(b,'small',types[row.kind])
+ }
+ display(selected);
+ const active=results.querySelector('[aria-pressed=true]');
+ if(active)results.scrollTop=active.offsetTop-results.firstElementChild.offsetTop-Math.max(0,(results.clientHeight-active.offsetHeight)*.45)
+}
+const chooseRoute=q('#routeChoice'),travel=q('#routeInfo');
+const stamp=(frame,fps)=>{const t=Math.floor((frame-1)/fps);return pad(Math.floor(t/60))+':'+pad(t%60)};
+book.routes.forEach((route,i)=>{el(chooseRoute,'option',route.name.replace(/\s{2,}/,'　')).value=String(i)});
+chooseRoute.value='2';
+function routePanel(){
+ const route=book.routes[Number(chooseRoute.value)];
+ travel.replaceChildren();el(travel,'p',route.description);
+ const steps=el(travel,'ol');route.steps.forEach(x=>el(steps,'li',x));
+ const rows=el(travel,'div',null,'lk-times');
+ for(const [f,name] of route.markers){
+  const row=el(rows,'div');el(row,'b',f+' 帧');el(row,'span',name);el(row,'time',stamp(f,route.fps))
+ }
+ el(travel,'small','模型步行段约 '+Math.round(route.walk_m)+' 米　·　'+route.fps+' 帧 / 秒。时间为动画进度，已略去办理手续和等候。');
+ const key='r'+pad(Number(chooseRoute.value)+1)+'_';
+ const group=data.findIndex(g=>g[1].some(v=>v[0].startsWith(key)));
+ if(group>=0){
+  const links=el(travel,'div',null,'lk-links');links.style.marginTop='12px';
+  data[group][1].forEach(([id,title],index)=>{
+   if(id.startsWith(key))button(links,'看'+title,()=>{dialog.close();changeGroup(group,index)}).textContent=title+' ↗'
+  })
+ }
+ if(chooseRoute.value==='2'){
+  const links=el(travel,'div',null,'lk-links');links.style.marginTop='12px';
+  const g=data.findIndex(a=>a[1][0][0]==='w1');
+  if(g>=0)button(links,'看 03 号漫游',()=>{dialog.close();changeGroup(g)}).textContent='从 22 号门走到舱门 ↗'
+ }
+}
+chooseRoute.onchange=routePanel;
+q('#lkRouteTab').onclick=()=>{
+ q('#lkFind').hidden=q('#lkRadio').hidden=true;q('#lkWalk').hidden=false;
+ ['#lkStands','#lkFrequencies'].forEach(id=>q(id).setAttribute('aria-pressed','false'));
+ q('#lkRouteTab').setAttribute('aria-pressed','true');
+ q('#lkNote').textContent='在 ZUTF_Walkthrough.blend 右上角选择同名场景，再输入帧号查看。路线依据公开资料复建，仅供模拟体验。';
+ routePanel()
+};
+function showRadio(on){
+ q('#lkWalk').hidden=true;q('#lkRouteTab').setAttribute('aria-pressed','false');
+ q('#lkFind').hidden=on;q('#lkRadio').hidden=!on;
+ q('#lkStands').setAttribute('aria-pressed',String(!on));q('#lkFrequencies').setAttribute('aria-pressed',String(on));
+ q('#lkNote').textContent=on?'单位为 MHz。121.550 同时列在放行与地面。数据经模拟器设施读回核对，未实测通信，仅用于游戏。':'只供模拟飞行使用。翼展为建模参考值，地面标记不能单独选位。进位引导由机模和游戏状态共同决定。'
+}
+for(const [name,channels]of book.freqs){
+ const section=el(q('#lkRadio'),'section');el(section,'strong',name);
+ const numbers=el(section,'div');channels.forEach(freq=>el(numbers,freq==='121.550'?'em':'span',freq))
+}
+q('#lkClose').onclick=()=>dialog.close();q('#lkStands').onclick=()=>{showRadio(false);showMatches(current);query.focus()};
+q('#lkFrequencies').onclick=()=>showRadio(true);
+query.oninput=()=>showMatches();kind.onchange=()=>showMatches(current);
+query.onkeydown=e=>{if(['Enter','ArrowDown'].includes(e.key)&&results.children.length){e.preventDefault();results.querySelector('[aria-pressed=true]').focus()}};
+results.onkeydown=e=>{if(!['ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();const b=e.key==='ArrowDown'?e.target.nextElementSibling:e.target.previousElementSibling;if(b){b.focus();b.click()}};
+dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}};
+})();
+</script>

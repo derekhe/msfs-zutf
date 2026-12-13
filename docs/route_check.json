@@ -1,0 +1,2165 @@
+{
+  "note": "Illustrative paths in the Blender master. Four rays per segment, floor samples at <=1.35 m. APM ride and vertical lift motion excluded from pedestrian tests.",
+  "routes": [
+    {
+      "route": "01   T2 → 201",
+      "walk_m": 896.88,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 685,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "02   T2 → 222",
+      "walk_m": 625.88,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 480,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "03   T2 → 233 / 234",
+      "walk_m": 654.57,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 500,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "04   T2 → 46",
+      "walk_m": 391.56,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 303,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "05   文化长廊 → 130",
+      "walk_m": 1059.07,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 806,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "06   文化长廊 → 45",
+      "walk_m": 1173.85,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 891,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07   文化长廊 → 27",
+      "walk_m": 1083.42,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 822,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08   APM → 126",
+      "walk_m": 890.35,
+      "apm_m": 505.84,
+      "lift_m": 42.9,
+      "samples": 683,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09   T1 → 101",
+      "walk_m": 849.17,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 648,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10   T1 → 118",
+      "walk_m": 423.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 329,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11   国际到达 → A1",
+      "walk_m": 919.09,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 699,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12   国内到达 → B2 出口",
+      "walk_m": 879.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 667,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13   T1 国内到达 → T2",
+      "walk_m": 992.97,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 756,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14   陆侧 T2 → GTC → T1",
+      "walk_m": 690.72,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 520,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15   T2 → 地铁 18 号线",
+      "walk_m": 255.49,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 195,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "16   T1 → 地铁 19 号线",
+      "walk_m": 257.73,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 197,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "17   T2 → 高铁天府机场站",
+      "walk_m": 421.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 322,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "18   高铁抵达 → J 岛",
+      "walk_m": 260.78,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 196,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "19   T1 → 20",
+      "walk_m": 405.54,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 314,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "20   GTC → 酒店托运",
+      "walk_m": 198.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 151,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "21   GTC → 云享酒店",
+      "walk_m": 210.75,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 161,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 101   国际出发",
+      "walk_m": 822.67,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 627,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 101   国际到达",
+      "walk_m": 1054.67,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 801,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 102   国际出发",
+      "walk_m": 875.22,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 669,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 102   国际到达",
+      "walk_m": 1104.32,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 838,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 103   国际出发",
+      "walk_m": 929.23,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 710,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 103   国际到达",
+      "walk_m": 1163.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 882,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 104   国际出发",
+      "walk_m": 952.56,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 730,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 104   国际到达",
+      "walk_m": 1183.06,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 897,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 105   国际出发",
+      "walk_m": 953.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 730,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 105   国际到达",
+      "walk_m": 1187.93,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 902,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 106/107   国际出发",
+      "walk_m": 996.09,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 762,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 106/107   国际到达",
+      "walk_m": 1238.02,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 939,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 108/109   国际出发",
+      "walk_m": 996.95,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 763,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 108/109   国际到达",
+      "walk_m": 1234.86,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 936,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 110   国际出发",
+      "walk_m": 986.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 756,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 110   国际到达",
+      "walk_m": 1220.71,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 927,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 111/112   国际出发",
+      "walk_m": 985.74,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 754,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 111/112   国际到达",
+      "walk_m": 1229.84,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 933,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 113   国际出发",
+      "walk_m": 847.61,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 647,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 113   国际到达",
+      "walk_m": 1066.73,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 810,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 114   国际出发",
+      "walk_m": 707.21,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 543,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 114   国际到达",
+      "walk_m": 947.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 722,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 115   国际出发",
+      "walk_m": 609.81,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 469,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 115   国际到达",
+      "walk_m": 849.26,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 647,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 116   国际出发",
+      "walk_m": 501.04,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 387,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 116   国际到达",
+      "walk_m": 740.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 566,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 117   国际出发",
+      "walk_m": 434.42,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 338,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 117   国际到达",
+      "walk_m": 655.12,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 501,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "09 · 118   国际出发",
+      "walk_m": 424.99,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 331,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 118   国际到达",
+      "walk_m": 669.45,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 512,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 119   跨楼出发",
+      "walk_m": 1006.28,
+      "apm_m": 505.84,
+      "lift_m": 42.9,
+      "samples": 770,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 119   国内到达",
+      "walk_m": 1145.86,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 873,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 120/121   跨楼出发",
+      "walk_m": 1024.67,
+      "apm_m": 505.84,
+      "lift_m": 42.9,
+      "samples": 781,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 120/121   国内到达",
+      "walk_m": 1164.25,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 884,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 122   跨楼出发",
+      "walk_m": 1013.01,
+      "apm_m": 505.84,
+      "lift_m": 42.9,
+      "samples": 774,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 122   国内到达",
+      "walk_m": 1152.59,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 877,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 123   跨楼出发",
+      "walk_m": 1011.54,
+      "apm_m": 505.84,
+      "lift_m": 42.9,
+      "samples": 773,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 123   国内到达",
+      "walk_m": 1151.13,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 876,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 124   跨楼出发",
+      "walk_m": 1010.88,
+      "apm_m": 505.84,
+      "lift_m": 42.9,
+      "samples": 773,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 124   国内到达",
+      "walk_m": 1150.46,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 876,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 125   跨楼出发",
+      "walk_m": 980.94,
+      "apm_m": 505.84,
+      "lift_m": 42.9,
+      "samples": 749,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 125   国内到达",
+      "walk_m": 1120.52,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 852,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 126   跨楼出发",
+      "walk_m": 885.74,
+      "apm_m": 505.84,
+      "lift_m": 42.9,
+      "samples": 679,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 126   国内到达",
+      "walk_m": 1025.32,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 782,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 127   跨楼出发",
+      "walk_m": 786.76,
+      "apm_m": 505.84,
+      "lift_m": 42.9,
+      "samples": 606,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 127   国内到达",
+      "walk_m": 935.07,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 715,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 128   跨楼出发",
+      "walk_m": 655.56,
+      "apm_m": 505.84,
+      "lift_m": 42.9,
+      "samples": 506,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 128   国内到达",
+      "walk_m": 817.99,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 625,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 129   国际到达",
+      "walk_m": 784.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 597,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 129   跨楼出发",
+      "walk_m": 1131.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 862,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 129   国内到达",
+      "walk_m": 841.73,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 643,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 29   转换层出发",
+      "walk_m": 1111.54,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 844,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 29   转换层到达",
+      "walk_m": 980.02,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 744,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 130   国际到达",
+      "walk_m": 919.46,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 698,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 130   跨楼出发",
+      "walk_m": 1066.43,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 812,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 130   国内到达",
+      "walk_m": 998.87,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 759,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 30   转换层出发",
+      "walk_m": 1133.03,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 859,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 30   转换层到达",
+      "walk_m": 1001.52,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 759,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 131   国际到达",
+      "walk_m": 1010.62,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 766,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 131   跨楼出发",
+      "walk_m": 1157.57,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 880,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 131   国内到达",
+      "walk_m": 1090.01,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 827,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 31   转换层出发",
+      "walk_m": 1221.38,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 927,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 31   转换层到达",
+      "walk_m": 1089.87,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 827,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 132/133   国际到达",
+      "walk_m": 1089.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 829,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 132/133   跨楼出发",
+      "walk_m": 1245.21,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 946,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 132/133   国内到达",
+      "walk_m": 1171.12,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 889,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 32/33   转换层出发",
+      "walk_m": 1319.12,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 1001,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 32/33   转换层到达",
+      "walk_m": 1187.6,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 901,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 134   国际到达",
+      "walk_m": 1173.09,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 893,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 134   跨楼出发",
+      "walk_m": 1330.3,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 1011,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 134   国内到达",
+      "walk_m": 1256.21,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 954,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 34   转换层出发",
+      "walk_m": 1407.27,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 1067,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 34   转换层到达",
+      "walk_m": 1275.75,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 967,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 135/136   国际到达",
+      "walk_m": 1188.68,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 904,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 135/136   跨楼出发",
+      "walk_m": 1352.02,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 1033,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 135/136   国内到达",
+      "walk_m": 1280.99,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 982,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 35/36   转换层出发",
+      "walk_m": 1417.07,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 1075,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 35/36   转换层到达",
+      "walk_m": 1285.56,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 975,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 137/138   国际到达",
+      "walk_m": 1176.51,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 894,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 137/138   跨楼出发",
+      "walk_m": 1333.69,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 1013,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 137/138   国内到达",
+      "walk_m": 1259.59,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 956,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 37/38   转换层出发",
+      "walk_m": 1396.81,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 1060,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 37/38   转换层到达",
+      "walk_m": 1265.29,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 960,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 139/140   国际到达",
+      "walk_m": 1192.53,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 907,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 139/140   跨楼出发",
+      "walk_m": 1347.92,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 1025,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 139/140   国内到达",
+      "walk_m": 1273.82,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 968,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 39/40   转换层出发",
+      "walk_m": 1425.79,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 1082,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 39/40   转换层到达",
+      "walk_m": 1294.28,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 982,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 141   国际到达",
+      "walk_m": 1180.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 898,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 141   跨楼出发",
+      "walk_m": 1337.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 1017,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 141   国内到达",
+      "walk_m": 1263.67,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 960,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 41   转换层出发",
+      "walk_m": 1409.64,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 1070,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 41   转换层到达",
+      "walk_m": 1278.12,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 970,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 142   国际到达",
+      "walk_m": 1086.13,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 824,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 142   跨楼出发",
+      "walk_m": 1243.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 944,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 142   国内到达",
+      "walk_m": 1169.38,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 886,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 42   转换层出发",
+      "walk_m": 1313.65,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 995,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 42   转换层到达",
+      "walk_m": 1182.13,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 895,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 143   国际到达",
+      "walk_m": 1068.86,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 809,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 143   跨楼出发",
+      "walk_m": 1217.15,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 925,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 143   国内到达",
+      "walk_m": 1149.59,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 872,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 43   转换层出发",
+      "walk_m": 1276.33,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 967,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 43   转换层到达",
+      "walk_m": 1144.81,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 867,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 144   国际到达",
+      "walk_m": 1007.66,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 764,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 144   跨楼出发",
+      "walk_m": 1155.94,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 880,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 144   国内到达",
+      "walk_m": 1088.38,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 827,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 44   转换层出发",
+      "walk_m": 1217.26,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 924,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 44   转换层到达",
+      "walk_m": 1085.74,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 824,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "10 · 145   国际到达",
+      "walk_m": 956.12,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 725,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "11 · 145   跨楼出发",
+      "walk_m": 1104.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 840,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "12 · 145   国内到达",
+      "walk_m": 1036.85,
+      "apm_m": 505.84,
+      "lift_m": 38.05,
+      "samples": 787,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "13 · 45   转换层出发",
+      "walk_m": 1165.76,
+      "apm_m": 0.0,
+      "lift_m": 5.0,
+      "samples": 884,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "14 · 45   转换层到达",
+      "walk_m": 1034.25,
+      "apm_m": 505.84,
+      "lift_m": 43.05,
+      "samples": 784,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 201   国内出发",
+      "walk_m": 890.52,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 681,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 201   国内到达",
+      "walk_m": 1155.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 874,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 202   国内出发",
+      "walk_m": 931.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 709,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 202   国内到达",
+      "walk_m": 1198.82,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 907,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 203/204   国内出发",
+      "walk_m": 942.69,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 718,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 203/204   国内到达",
+      "walk_m": 1211.07,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 916,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 205   国内出发",
+      "walk_m": 950.28,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 723,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 205   国内到达",
+      "walk_m": 1223.35,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 925,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 206/207   国内出发",
+      "walk_m": 979.57,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 746,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 206/207   国内到达",
+      "walk_m": 1252.73,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 949,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 208   国内出发",
+      "walk_m": 987.48,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 752,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 208   国内到达",
+      "walk_m": 1255.73,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 950,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 209   国内出发",
+      "walk_m": 987.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 752,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 209   国内到达",
+      "walk_m": 1262.61,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 956,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 210   国内出发",
+      "walk_m": 1003.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 763,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 210   国内到达",
+      "walk_m": 1279.15,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 967,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 211   国内出发",
+      "walk_m": 869.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 665,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 211   国内到达",
+      "walk_m": 1128.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 856,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 212/213   国内出发",
+      "walk_m": 767.67,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 587,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 212/213   国内到达",
+      "walk_m": 1041.1,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 789,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 214   国内出发",
+      "walk_m": 612.34,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 471,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 214   国内到达",
+      "walk_m": 885.21,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 673,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 215   国内出发",
+      "walk_m": 504.53,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 390,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 215   国内到达",
+      "walk_m": 778.54,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 593,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 216   国内出发",
+      "walk_m": 416.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 325,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 216   国内到达",
+      "walk_m": 677.97,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 518,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 217   国内出发",
+      "walk_m": 408.81,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 319,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 217   国内到达",
+      "walk_m": 663.61,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 506,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 218   国内出发",
+      "walk_m": 508.21,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 393,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 218   国内到达",
+      "walk_m": 769.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 586,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 219/220   国内出发",
+      "walk_m": 599.81,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 459,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 219/220   国内到达",
+      "walk_m": 869.76,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 660,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 221   国内出发",
+      "walk_m": 623.15,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 477,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 221   国内到达",
+      "walk_m": 892.14,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 676,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 222   国内出发",
+      "walk_m": 613.83,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 471,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 222   国内到达",
+      "walk_m": 879.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 667,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 223   国内出发",
+      "walk_m": 636.69,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 490,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 223   国内到达",
+      "walk_m": 899.36,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 682,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 224/225   国内出发",
+      "walk_m": 637.1,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 488,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 224/225   国内到达",
+      "walk_m": 901.21,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 684,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 226   国内出发",
+      "walk_m": 639.04,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 490,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 226   国内到达",
+      "walk_m": 901.78,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 683,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 227   国内出发",
+      "walk_m": 628.26,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 483,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 227   国内到达",
+      "walk_m": 897.75,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 680,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 228   国内出发",
+      "walk_m": 550.1,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 423,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 228   国内到达",
+      "walk_m": 803.7,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 610,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 229   国内出发",
+      "walk_m": 409.73,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 317,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 229   国内到达",
+      "walk_m": 670.77,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 511,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 230/231   国内出发",
+      "walk_m": 420.92,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 327,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 230/231   国内到达",
+      "walk_m": 682.68,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 520,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 232   国内出发",
+      "walk_m": 531.85,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 412,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 232   国内到达",
+      "walk_m": 804.77,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 611,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 233/234   国内出发",
+      "walk_m": 647.91,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 499,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 233/234   国内到达",
+      "walk_m": 915.02,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 693,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 235   国内出发",
+      "walk_m": 774.97,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 597,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 235   国内到达",
+      "walk_m": 1046.1,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 792,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 236   国内出发",
+      "walk_m": 850.61,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 661,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 236   国内到达",
+      "walk_m": 1111.88,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 853,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 237/238   国内出发",
+      "walk_m": 942.05,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 721,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 237/238   国内到达",
+      "walk_m": 1203.73,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 914,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 239/240   国内出发",
+      "walk_m": 958.39,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 734,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 239/240   国内到达",
+      "walk_m": 1219.09,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 925,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 241/242   国内出发",
+      "walk_m": 958.14,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 733,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 241/242   国内到达",
+      "walk_m": 1219.99,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 926,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 243/244   国内出发",
+      "walk_m": 965.6,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 740,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 243/244   国内到达",
+      "walk_m": 1227.38,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 933,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 245   国内出发",
+      "walk_m": 968.74,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 742,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 245   国内到达",
+      "walk_m": 1229.0,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 933,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 246   国内出发",
+      "walk_m": 953.9,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 730,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 246   国内到达",
+      "walk_m": 1214.06,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 921,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 247   国内出发",
+      "walk_m": 882.96,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 678,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 247   国内到达",
+      "walk_m": 1143.58,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 870,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 248   国内出发",
+      "walk_m": 831.6,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 639,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 248   国内到达",
+      "walk_m": 1091.77,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 830,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 249   国内出发",
+      "walk_m": 791.22,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 607,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 249   国内到达",
+      "walk_m": 1061.32,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 801,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 250   国内出发",
+      "walk_m": 743.65,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 572,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 250   国内到达",
+      "walk_m": 1011.44,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 764,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 251   国内出发",
+      "walk_m": 695.41,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 536,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 251   国内到达",
+      "walk_m": 963.52,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 729,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "07 · 252   国内出发",
+      "walk_m": 648.29,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 500,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "08 · 252   国内到达",
+      "walk_m": 916.87,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 694,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 27   候车登机",
+      "walk_m": 1083.42,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 822,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 28   候车登机",
+      "walk_m": 1075.13,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 816,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 20   候车登机",
+      "walk_m": 405.54,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 314,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 21   候车登机",
+      "walk_m": 390.14,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 301,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 22   候车登机",
+      "walk_m": 386.5,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 298,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 23   候车登机",
+      "walk_m": 392.23,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 302,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 24   候车登机",
+      "walk_m": 402.58,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 311,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 25   候车登机",
+      "walk_m": 410.92,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 319,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 26   候车登机",
+      "walk_m": 425.02,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 331,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 46   候车登机",
+      "walk_m": 391.56,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 303,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 47   候车登机",
+      "walk_m": 380.78,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 295,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 48   候车登机",
+      "walk_m": 377.54,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 292,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 49   候车登机",
+      "walk_m": 381.65,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 295,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 50   候车登机",
+      "walk_m": 391.66,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 302,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 51   候车登机",
+      "walk_m": 401.05,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 310,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 52   候车登机",
+      "walk_m": 412.0,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 319,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 53   候车登机",
+      "walk_m": 550.8,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 422,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 54   候车登机",
+      "walk_m": 534.82,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 410,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 55   候车登机",
+      "walk_m": 533.43,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 408,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 56   候车登机",
+      "walk_m": 538.21,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 413,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 57   候车登机",
+      "walk_m": 549.02,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 423,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 58   候车登机",
+      "walk_m": 555.24,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 428,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 59   候车登机",
+      "walk_m": 565.6,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 435,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    },
+    {
+      "route": "15 · 60   候车登机",
+      "walk_m": 576.41,
+      "apm_m": 0.0,
+      "lift_m": 10.45,
+      "samples": 444,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    }
+  ]
+}

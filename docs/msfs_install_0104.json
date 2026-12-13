@@ -1,0 +1,22 @@
+{
+  "version": "0.10.4",
+  "backupVersion": "0.10.3",
+  "installedUTC": "2026-12-13T03:00:43.9309061Z",
+  "verifiedFiles": 765,
+  "changed": {
+    "layout.json": {
+      "before": "e256b03e76435360074c3ec09cc1b267cea5816d71f9246a1652bcc4d732ecc8",
+      "after": "fffd9a326f8eba0d7d889381c09aa71d2f36694dbb44dcaa8b788a7ac007b7cf"
+    },
+    "manifest.json": {
+      "before": "dfefeb207cd3747c353b43d19a21682e3276ff0ed71e45384cdf346006e70767",
+      "after": "8991fd9773bfd3b9cf4c7b0559986493a1815d07593663eccddfc98a34f1b4f1"
+    },
+    "scenery/tianfu/zutf/wasm/tianfudock.wasm": {
+      "before": "5d2025843faf129483436ecb66c62ec41ec00e48e29a6a6226e0154f0c595f08",
+      "after": "4e395dc7a48bf11d886bcdc245e63e117724dbd880e82f85b4d65ff25c46a184"
+    }
+  },
+  "unchanged": 762,
+  "packageSHA256": "f48c371e53b3774f043a322312150ad4a71cf45649b7e53ef14c0b3fea76d6f5"
+}

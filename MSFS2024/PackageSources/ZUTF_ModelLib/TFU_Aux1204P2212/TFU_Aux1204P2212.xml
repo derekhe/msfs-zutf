@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModelInfo version="1.1" guid="{12D93F83-846E-5744-AAFB-F016D3CE88D2}">
+  <LODS>
+    <LOD minSize="69" ModelFile="TFU_Aux1204P2212_LOD00.gltf" />
+    <LOD minSize="0" ModelFile="TFU_Aux1204P2212_LOD01.gltf" />
+  </LODS>
+</ModelInfo>

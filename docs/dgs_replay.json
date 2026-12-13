@@ -1,0 +1,15 @@
+{
+  "scene": "03  233 进位  |  Docking",
+  "views": 457,
+  "screenSideChecks": 249,
+  "maxLateralErrorM": 5.9e-05,
+  "frames": 120,
+  "distinctStates": 93,
+  "stopAtFrame": 94,
+  "atRest": 104,
+  "programHz": 12,
+  "animationFps": 24,
+  "sideAtStartM": 0.89,
+  "distanceAtStartM": 17.7,
+  "note": "Local WebAssembly with simulated input, XML visibility and glTF screen geometry. Not captured in the simulator."
+}

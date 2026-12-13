@@ -1,0 +1,36 @@
+{
+  "checkedUTC": "2026-12-12T23:35:50+00:00",
+  "installedVersion": "0.10.3",
+  "simulator": "SunRise",
+  "version": "12.2.282174.999",
+  "simRunning": true,
+  "airport": "成都天府国际机场",
+  "counts": {
+    "N_RUNWAYS": 3,
+    "N_STARTS": 5,
+    "N_FREQUENCIES": 27,
+    "N_JETWAYS": 83,
+    "N_TAXI_POINTS": 7157,
+    "N_TAXI_PARKINGS": 220,
+    "N_TAXI_PATHS": 8313,
+    "N_TAXI_NAMES": 126,
+    "N_APPROACHES": 10,
+    "N_DEPARTURES": 73,
+    "N_ARRIVALS": 44,
+    "N_VDGS": 83
+  },
+  "readback": {
+    "parking": 220,
+    "frequencies": 27,
+    "jetways": 83
+  },
+  "differences": {
+    "parkingMissing": [],
+    "parkingExtra": [],
+    "parkingMismatch": [],
+    "frequenciesMissingHz": [],
+    "jetwaysMissing": [],
+    "jetwaysExtra": []
+  },
+  "exceptions": []
+}

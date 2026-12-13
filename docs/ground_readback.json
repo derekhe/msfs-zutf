@@ -1,0 +1,81 @@
+{
+  "utc": "2026-12-12T23:35:54+00:00",
+  "airport": "ZUTF",
+  "parkingIdsCompared": 220,
+  "parkingDisplacementM": {
+    "median": 0.1071,
+    "max": 0.2742
+  },
+  "parking233M": 0.0659,
+  "resolvedARP": {
+    "lat": 30.30796241015196,
+    "lon": 104.45059731602669,
+    "alt": 434.55401611328125,
+    "magvar": 2.0
+  },
+  "matchedSourcePoints": 7128,
+  "nearestDisplacementM": {
+    "median": 0.1145,
+    "max": 2.2105
+  },
+  "loadedPaths": 8313,
+  "referenceLinks": 7758,
+  "directLinks": 7661,
+  "note": "Raw SDK BIAS_X/Z relative to the airport reference point returned by SimConnect. Taxi points matched by location, network pairs compared without parking and service endpoints.",
+  "distinctMatchedNodes": 7118,
+  "network": {
+    "aircraftNetwork": {
+      "links": 6170,
+      "direct": 6124,
+      "split": 44,
+      "merged": 2,
+      "disconnected": 0,
+      "segmentsPerSplit": {
+        "2": 43,
+        "3": 1
+      },
+      "maxExtraLengthM": 1.1342
+    },
+    "vehicleNetwork": {
+      "links": 1588,
+      "direct": 1536,
+      "split": 52,
+      "merged": 0,
+      "disconnected": 0,
+      "segmentsPerSplit": {
+        "2": 45,
+        "3": 4,
+        "5": 2,
+        "7": 1
+      },
+      "maxExtraLengthM": 0.9796
+    },
+    "runwayNetworkNodes": 5588,
+    "runwayNodes": 54,
+    "runwayNodesConnected": 54,
+    "parkingLinks": 208,
+    "parkingLinksReachingRunways": 208,
+    "holdPoints": 36,
+    "holdPointsReachingRunways": 36,
+    "otherTaxiComponents": 6,
+    "otherTaxiNodes": 15,
+    "otherTaxiNodesAlsoOnVehicleNetwork": 15,
+    "vehicleAreas": [
+      {
+        "nodes": 1015,
+        "vehicleStarts": 6,
+        "serviceLinks": 150
+      },
+      {
+        "nodes": 638,
+        "vehicleStarts": 6,
+        "serviceLinks": 63
+      }
+    ],
+    "serviceLinks": 213,
+    "serviceLinksReachingVehicleStarts": 213,
+    "method": "Undirected SimConnect paths. Aircraft and service vehicles tested separately. Split counts mean alternative local chains, not necessarily one-to-one simulator edits. No ATC, AI or pushback behavior inferred.",
+    "passed": true
+  },
+  "captureUTC": "2026-12-12T23:35:53+00:00"
+}

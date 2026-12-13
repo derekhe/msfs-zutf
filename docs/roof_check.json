@@ -1,0 +1,6 @@
+{
+  "vertices": 475888,
+  "thresholdM": 0.106,
+  "scope": "Terminal soffits and public interior meshes above z=18 against main roof. Excludes six open courtyards, the central raised skylight and its 164 mm perimeter frame.",
+  "exceptions": []
+}

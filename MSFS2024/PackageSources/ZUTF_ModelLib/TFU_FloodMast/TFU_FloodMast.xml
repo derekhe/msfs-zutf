@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModelInfo version="1.1" guid="{470F7D0F-A350-5AFF-AF09-05316A70D75E}">
+  <LODS>
+    <LOD minSize="51" ModelFile="TFU_FloodMast_LOD00.gltf" />
+    <LOD minSize="17" ModelFile="TFU_FloodMast_LOD01.gltf" />
+    <LOD minSize="5" ModelFile="TFU_FloodMast_LOD02.gltf" />
+    <LOD minSize="0" ModelFile="TFU_FloodMast_LOD03.gltf" />
+  </LODS>
+</ModelInfo>

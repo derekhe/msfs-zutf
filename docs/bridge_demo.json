@@ -1,0 +1,14 @@
+{
+  "label": "233",
+  "note": "Blender demonstration, custom reference twinjet. Native MSFS docking uses its own IK and aircraft data.",
+  "poses": 361,
+  "maxPavementErrorM": 0.0,
+  "doorErrorM": 0.0,
+  "travelM": 22.562,
+  "heightAtParkM": 4.675,
+  "heightAtDoorM": 3.5,
+  "blender": "ZUTF · 233 廊桥对接演示",
+  "movingMeshes": 12,
+  "maxMatrixDeviation": 3e-07,
+  "verifiedFrames": 11
+}

@@ -1,0 +1,14 @@
+{
+  "note": "233 boarding exhibit in ZUTF_Walkthrough.blend. Four rays per segment, floor samples every 0.123 m or less from fixed gallery to the forward door.",
+  "routes": [
+    {
+      "route": "03   T2 → 233 · 已连接客舱",
+      "walk_m": 39.33,
+      "apm_m": 0.0,
+      "lift_m": 0.0,
+      "samples": 327,
+      "obstructionZones": 0,
+      "unsupportedZones": 0
+    }
+  ]
+}

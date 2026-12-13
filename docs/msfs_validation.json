@@ -1,0 +1,75 @@
+{
+  "airport": {
+    "runways": 3,
+    "windsocks": 4,
+    "arrivalLights": 4,
+    "starts": 5,
+    "com": 27,
+    "parking": 208,
+    "jetways": 83,
+    "taxiPaths": 6378,
+    "holds": 36,
+    "taxiSigns": 442,
+    "vehicleBays": 12,
+    "vehicleSegments": 1600,
+    "serviceSpurs": 213,
+    "apronControls": 8,
+    "busStands": 96,
+    "allParkingConnected": true,
+    "minStandCircleClearanceM": 0.991
+  },
+  "art": {
+    "sceneryObjects": 177,
+    "projectedMeshes": 367,
+    "models": 475,
+    "LODLevels": 772,
+    "textures": 28,
+    "normalBatches": 8,
+    "remoteLightMasts": 70,
+    "lights": 502,
+    "trianglesHighest": 7694373
+  },
+  "bridge": {
+    "name": "Tianfu_GlassBridge",
+    "stands": 83,
+    "rigNodes": 12,
+    "IKChains": 3,
+    "triangles": [
+      11396,
+      4868,
+      1120,
+      450
+    ],
+    "maxXmlPivotRoundtripMm": 0.0068,
+    "maxXmlHeadingErrorDeg": 5e-06
+  },
+  "docking": {
+    "indicators": 83,
+    "LEDGroups": 49,
+    "moduleSHA256": "4e395dc7a48bf11d886bcdc245e63e117724dbd880e82f85b4d65ff25c46a184",
+    "syntheticWasmChecks": 664
+  },
+  "build": {
+    "package": "tianfu-airport-zutf-chengdu",
+    "version": "0.10.4",
+    "layoutEntries": 763,
+    "bytes": 269391360
+  },
+  "resourcePaths": {
+    "sourceModels": 942,
+    "sourceUris": 3315,
+    "compiledModels": 170,
+    "compiledUris": 184,
+    "absoluteOrEscapingPaths": 0
+  },
+  "boarding": {
+    "graphs": 181,
+    "spawnNodes": 360,
+    "nodes": 1588,
+    "edges": 1319,
+    "gateLinks": 179,
+    "walkVariants": 716,
+    "sameAsSource": true
+  },
+  "sdkReportedErrors": 0
+}
